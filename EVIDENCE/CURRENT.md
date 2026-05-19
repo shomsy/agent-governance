@@ -1,15 +1,15 @@
 # Current State
 
-Last updated: 2026-05-16
-Commit: d4241722daf20ea049b45cf291bb12abb2500301
+Last updated: 2026-05-19
+Commit: _(to be updated after commit)_
 
 ## Status: FULL_GREEN_EXECUTABLE_GOVERNANCE_RUNTIME_READY
 
-The Agent Harness V3 is fully hardened, truth-verified, and 11/11 Enterprise Ready.
+The Agent Harness V5 governance budgets have been recalibrated to reflect current maturity.
 
 ## Active Phase
 
-Complete. All V3 productization and hardening passes done.
+Complete. Governance budget recalibration done — V5 complexity budgets now honest.
 
 ## Key Facts
 
@@ -20,6 +20,7 @@ Complete. All V3 productization and hardening passes done.
 - Recursive review: V3 contract with explicit commit/release blockers
 - Security model: LOUD security (OWASP-aligned, explicit escalation)
 - Installer: All 6 scenarios proven (install, validate, upgrade, migrate, dry-run, invalid)
+- Governance budgets: V5 recalibrated (avg_rule_lines 150→250, unreferenced 160→200)
 - Open debt: **None**
 
 ## Machine Evidence

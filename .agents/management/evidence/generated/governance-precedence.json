@@ -10,25 +10,25 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md": {
+    ".agents/governance/agents/orchestration/society-of-mind-pattern.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/agents/roles/agent-roles.md": {
+    ".agents/governance/agents/roles/agent-roles.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/agents/roles/agent-roles.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/architecture/ARCHITECTURE.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/architecture/README.md": {
+    ".agents/governance/architecture/README.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/architecture/README.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/architecture/adoption-model.md": {
       "won": true,
@@ -46,6 +46,16 @@
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
     ".agents/.rules/governance/architecture/execution-profiles.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/governance/architecture/how-to-architecture-extension.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/governance/architecture/how-to-architecture.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
@@ -105,6 +115,11 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
+    ".agents/governance/architecture/runtime-kernel.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
     ".agents/governance/architecture/survivability-analysis.md": {
       "won": true,
       "shadowed_path": null,
@@ -114,6 +129,11 @@
       "won": true,
       "shadowed_path": ".agents/.rules/governance/core/README.md",
       "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/.rules/governance/core/architecture-law.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
     ".agents/governance/core/bootstrap/agent-bootstrap.md": {
       "won": true,
@@ -195,27 +215,42 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md": {
+    ".agents/governance/delivery/workflows/workflow-pipelines.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/execution/README.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/approvals/approval-policy.md": {
+    ".agents/governance/execution/approvals/approval-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/approvals/approval-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/execution/execution-lifecycle.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/hooks/hooks-policy.md": {
+    ".agents/governance/execution/execution-substrate-architecture.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/policy/execution-policy.md": {
+    ".agents/governance/execution/hooks/hooks-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/hooks/hooks-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/execution/policy/execution-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/policy/execution-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/execution/replay-lifecycle.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
@@ -225,12 +260,202 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md": {
+    ".agents/governance/execution/routing/prompt-to-governance-flow.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/execution/sandbox/sandbox-boundary-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/.rules/governance/framework-dictionary/README.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md": {
+    ".agents/.rules/governance/framework-dictionary/infrastructure/daemon.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/pipeline.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/runtime.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/sandbox.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/scheduler.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/support.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/worker.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/adapter.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/bundler.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/compiler.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/loader.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/middleware.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/plugin.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/resolver.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/command.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/contract.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/controller.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/diagnostic.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/domain.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/dto.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/entity-manager.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event-listener.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event-subscriber.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/facade.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/guard.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/kernel.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/middleware.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/migration.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/normalizer.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/policy.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/query-builder.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/repository.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/seeder.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/serializer.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/service-provider.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/value-object.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
@@ -240,75 +465,75 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md": {
+    ".agents/governance/integrations/mcp/mcp-integration-policy.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/integrations/platforms/platform-compatibility.md": {
+    ".agents/governance/integrations/platforms/platform-compatibility.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/integrations/platforms/platform-compatibility.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/intelligence/README.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/intelligence/context/artifact-contract.md": {
+    ".agents/governance/intelligence/context/artifact-contract.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/artifact-contract.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/artifact-standard.md": {
+    ".agents/governance/intelligence/context/artifact-standard.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/artifact-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/context-management.md": {
+    ".agents/governance/intelligence/context/context-management.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/context-management.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md": {
+    ".agents/governance/intelligence/context/subagent-delegation-policy.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/system-rules.md": {
+    ".agents/governance/intelligence/context/system-rules.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/system-rules.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/tooling-integration.md": {
+    ".agents/governance/intelligence/context/tooling-integration.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/tooling-integration.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/learning/continuous-learning.md": {
+    ".agents/governance/intelligence/learning/continuous-learning.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/learning/continuous-learning.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/learning/instincts-policy.md": {
+    ".agents/governance/intelligence/learning/instincts-policy.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/learning/instincts-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/learning/metrics-standard.md": {
+    ".agents/governance/intelligence/learning/metrics-standard.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/learning/metrics-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md": {
+    ".agents/governance/intelligence/memory/memory-lifecycle.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md": {
+    ".agents/governance/intelligence/memory/universal-memory-standard.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/intelligence/memory/v3-intelligence-lifecycle.md": {
       "won": true,
@@ -320,15 +545,15 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/product/standards/product-management-standard.md": {
+    ".agents/governance/product/standards/product-management-standard.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/product/standards/product-management-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/profiles/README.md": {
+    ".agents/governance/profiles/README.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/profiles/README.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/profiles/architecture/feature-first.md": {
       "won": true,
@@ -395,7 +620,32 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/profiles/languages/nodejs.md": {
+    ".agents/governance/profiles/languages/nodejs.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/profiles/languages/nodejs.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/clean-code.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/code-style.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/coding-standards.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-attributes-di.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-features.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
@@ -440,6 +690,41 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
+    ".agents/.rules/governance/profiles/project-types/framework.d/architecture.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/code-review.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/design-components.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/performance.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/production-readiness.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/security.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/unit-test.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
     ".agents/.rules/governance/profiles/project-types/framework.md": {
       "won": true,
       "shadowed_path": null,
@@ -475,20 +760,20 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/profiles/roles/engineering-reviewer.md": {
+    ".agents/governance/profiles/roles/engineering-reviewer.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/profiles/roles/engineering-reviewer.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md": {
+    ".agents/governance/profiles/roles/legal-executive-reviewer.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md": {
+    ".agents/governance/profiles/roles/ux-ui-reviewer.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/security/README.md": {
       "won": true,
@@ -530,10 +815,10 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md": {
+    ".agents/governance/security/tool-and-plugin-capability-isolation.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/security/vulnerability-and-incident-response.md": {
       "won": true,
@@ -545,10 +830,10 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/skills/contract/skill-contract.md": {
+    ".agents/governance/skills/contract/skill-contract.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/skills/contract/skill-contract.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/standards/README.md": {
       "won": true,
@@ -560,20 +845,30 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/coding/codex-usage-policy.md": {
+    ".agents/governance/standards/coding/codex-usage-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/standards/coding/codex-usage-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/standards/coding/how-to-clean-code.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/coding/how-to-coding-standards.md": {
+    ".agents/governance/standards/coding/how-to-code-style.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/coding/naming-standard.md": {
+    ".agents/governance/standards/coding/how-to-coding-standards.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/standards/coding/how-to-coding-standards.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/standards/coding/naming-standard.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/standards/coding/naming-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/governance/standards/documentation/evidence-model.md": {
       "won": true,
@@ -610,39 +905,86 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/governance/governance-authoring-standard.md": {
+    ".agents/.rules/governance/standards/governance/finding-lifecycle.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/governance/standards/governance/governance-authoring-standard.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/standards/governance/governance-authoring-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/standards/governance/governance-evolution-policy.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/review/how-to-code-review.md": {
+    ".agents/governance/standards/review/how-to-code-review.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/standards/review/how-to-code-review.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/standards/review/how-to-strict-review.md": {
+    ".agents/governance/standards/review/how-to-strict-review.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/standards/review/how-to-strict-review.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/standards/review/recursive-review-contract.md": {
+    ".agents/governance/standards/review/recursive-review-contract.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/standards/review/recursive-review-contract.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/standards/testing/how-to-unit-test.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     }
   },
   "shadowed_rules": {
+    ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md": ".agents/governance/agents/orchestration/society-of-mind-pattern.md",
+    ".agents/.rules/governance/agents/roles/agent-roles.md": ".agents/governance/agents/roles/agent-roles.md",
+    ".agents/.rules/governance/architecture/README.md": ".agents/governance/architecture/README.md",
     ".agents/.rules/governance/core/README.md": ".agents/governance/core/README.md",
     ".agents/.rules/governance/core/bootstrap/agent-bootstrap.md": ".agents/governance/core/bootstrap/agent-bootstrap.md",
     ".agents/.rules/governance/core/bootstrap/canonical-bootstrap-lifecycle.md": ".agents/governance/core/bootstrap/canonical-bootstrap-lifecycle.md",
     ".agents/.rules/governance/core/flags/feature-flags.md": ".agents/governance/core/flags/feature-flags.md",
     ".agents/.rules/governance/core/quality/quality-gates.md": ".agents/governance/core/quality/quality-gates.md",
     ".agents/.rules/governance/core/resolution/profile-resolution-algorithm.md": ".agents/governance/core/resolution/profile-resolution-algorithm.md",
-    ".agents/.rules/governance/standards/documentation/evidence-model.md": ".agents/governance/standards/documentation/evidence-model.md"
+    ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md": ".agents/governance/delivery/workflows/workflow-pipelines.md",
+    ".agents/.rules/governance/execution/approvals/approval-policy.md": ".agents/governance/execution/approvals/approval-policy.md",
+    ".agents/.rules/governance/execution/hooks/hooks-policy.md": ".agents/governance/execution/hooks/hooks-policy.md",
+    ".agents/.rules/governance/execution/policy/execution-policy.md": ".agents/governance/execution/policy/execution-policy.md",
+    ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md": ".agents/governance/execution/routing/prompt-to-governance-flow.md",
+    ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md": ".agents/governance/execution/sandbox/sandbox-boundary-policy.md",
+    ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md": ".agents/governance/integrations/mcp/mcp-integration-policy.md",
+    ".agents/.rules/governance/integrations/platforms/platform-compatibility.md": ".agents/governance/integrations/platforms/platform-compatibility.md",
+    ".agents/.rules/governance/intelligence/context/artifact-contract.md": ".agents/governance/intelligence/context/artifact-contract.md",
+    ".agents/.rules/governance/intelligence/context/artifact-standard.md": ".agents/governance/intelligence/context/artifact-standard.md",
+    ".agents/.rules/governance/intelligence/context/context-management.md": ".agents/governance/intelligence/context/context-management.md",
+    ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md": ".agents/governance/intelligence/context/subagent-delegation-policy.md",
+    ".agents/.rules/governance/intelligence/context/system-rules.md": ".agents/governance/intelligence/context/system-rules.md",
+    ".agents/.rules/governance/intelligence/context/tooling-integration.md": ".agents/governance/intelligence/context/tooling-integration.md",
+    ".agents/.rules/governance/intelligence/learning/continuous-learning.md": ".agents/governance/intelligence/learning/continuous-learning.md",
+    ".agents/.rules/governance/intelligence/learning/instincts-policy.md": ".agents/governance/intelligence/learning/instincts-policy.md",
+    ".agents/.rules/governance/intelligence/learning/metrics-standard.md": ".agents/governance/intelligence/learning/metrics-standard.md",
+    ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md": ".agents/governance/intelligence/memory/memory-lifecycle.md",
+    ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md": ".agents/governance/intelligence/memory/universal-memory-standard.md",
+    ".agents/.rules/governance/product/standards/product-management-standard.md": ".agents/governance/product/standards/product-management-standard.md",
+    ".agents/.rules/governance/profiles/README.md": ".agents/governance/profiles/README.md",
+    ".agents/.rules/governance/profiles/languages/nodejs.md": ".agents/governance/profiles/languages/nodejs.md",
+    ".agents/.rules/governance/profiles/roles/engineering-reviewer.md": ".agents/governance/profiles/roles/engineering-reviewer.md",
+    ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md": ".agents/governance/profiles/roles/legal-executive-reviewer.md",
+    ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md": ".agents/governance/profiles/roles/ux-ui-reviewer.md",
+    ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md": ".agents/governance/security/tool-and-plugin-capability-isolation.md",
+    ".agents/.rules/governance/skills/contract/skill-contract.md": ".agents/governance/skills/contract/skill-contract.md",
+    ".agents/.rules/governance/standards/coding/codex-usage-policy.md": ".agents/governance/standards/coding/codex-usage-policy.md",
+    ".agents/.rules/governance/standards/coding/how-to-coding-standards.md": ".agents/governance/standards/coding/how-to-coding-standards.md",
+    ".agents/.rules/governance/standards/coding/naming-standard.md": ".agents/governance/standards/coding/naming-standard.md",
+    ".agents/.rules/governance/standards/documentation/evidence-model.md": ".agents/governance/standards/documentation/evidence-model.md",
+    ".agents/.rules/governance/standards/governance/governance-authoring-standard.md": ".agents/governance/standards/governance/governance-authoring-standard.md",
+    ".agents/.rules/governance/standards/review/how-to-code-review.md": ".agents/governance/standards/review/how-to-code-review.md",
+    ".agents/.rules/governance/standards/review/how-to-strict-review.md": ".agents/governance/standards/review/how-to-strict-review.md",
+    ".agents/.rules/governance/standards/review/recursive-review-contract.md": ".agents/governance/standards/review/recursive-review-contract.md"
   }
 }

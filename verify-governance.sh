@@ -190,7 +190,7 @@ if [ -d "$TARGET_DIR/.agents/governance" ]; then
             
             subfolder=$(echo "$rel_overlay" | cut -d'/' -f1)
             case "$subfolder" in
-                agents|architecture|core|delivery|execution|integrations|intelligence|product|profiles|security|skills|standards)
+                agents|architecture|core|delivery|execution|framework-dictionary|integrations|intelligence|product|profiles|security|skills|standards)
                     # Valid path structure
                     ;;
                 *)
@@ -329,6 +329,12 @@ echo "✅ [KERNEL] Stale Evidence Audits Complete."
 
 # --- Check 12: Finding Lifecycle Closure ---
 echo "🔍 [KERNEL] Checking Finding Lifecycle Closure..."
+BIN_DIR="$TARGET_DIR/.agents/skills/bin"
+if [ ! -f "$BIN_DIR/finding_decisions.py" ]; then
+    if [ -f "$TARGET_DIR/.agents/.rules/skills/bin/finding_decisions.py" ]; then
+        BIN_DIR="$TARGET_DIR/.agents/.rules/skills/bin"
+    fi
+fi
 FINDING_TOOL="$BIN_DIR/finding_decisions.py"
 if [ -f "$FINDING_TOOL" ]; then
     FINDING_OUTPUT=$(python3 "$FINDING_TOOL" --dir "$TARGET_DIR" validate 2>&1) || FINDING_RC=$?
@@ -371,7 +377,7 @@ fi
 # These are tool-level governance checks. They report findings but do not
 # override kernel-level pass/fail. Kernel checks (exit codes 10-19) remain
 # the authoritative gate. Tool findings are reported as warnings.
-BIN_DIR="$TARGET_DIR/.agents/skills/bin"
+# BIN_DIR already defined above for finding lifecycle check.
 if [ ! -f "$BIN_DIR/compile-governance.py" ]; then
     if [ -f "$TARGET_DIR/.agents/.rules/skills/bin/compile-governance.py" ]; then
         BIN_DIR="$TARGET_DIR/.agents/.rules/skills/bin"

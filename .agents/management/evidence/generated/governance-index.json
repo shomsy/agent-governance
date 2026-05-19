@@ -14,22 +14,22 @@
       "rule_ids": [],
       "checksum": "52b3037fbf4ead7588c9285f3c534b87a41f09da4c5136f0c2182390da42d143"
     },
-    ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md": {
-      "path": ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md",
+    ".agents/governance/agents/orchestration/society-of-mind-pattern.md": {
+      "path": ".agents/governance/agents/orchestration/society-of-mind-pattern.md",
       "frontmatter": {
-        "description": "\"Society of Mind - Multi-Agent Orchestration & Lifecycle\"",
-        "version": "3.0.0"
+        "description": "\"Society of Mind - Hierarchical Team Encapsulation\"",
+        "version": "1.0.0"
       },
       "links": [],
       "rule_ids": [],
-      "checksum": "cf70b7fca05e09e6e9950fbd28890de545b2006fc59d7c81a85fd0bae041f8ab"
+      "checksum": "c7c51e57dfc666886011808d5d28fe47f1b0157b1cf292d2f36c710b3749fd18"
     },
-    ".agents/.rules/governance/agents/roles/agent-roles.md": {
-      "path": ".agents/.rules/governance/agents/roles/agent-roles.md",
+    ".agents/governance/agents/roles/agent-roles.md": {
+      "path": ".agents/governance/agents/roles/agent-roles.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "3d54d3e0e1a982b3e8246cfdb3be8665e679f8a4c7d939e40557dcaf1fb85ee0"
+      "checksum": "1192ec7c184b53fe2ad96608d8caa0b315c28bd0d80d99090fd96c39ca12a0db"
     },
     ".agents/.rules/governance/architecture/ARCHITECTURE.md": {
       "path": ".agents/.rules/governance/architecture/ARCHITECTURE.md",
@@ -38,12 +38,12 @@
       "rule_ids": [],
       "checksum": "0b2f36ec583b75d5560b162a1d951fae59918e1c241b6cf0e2d21c5e69199b43"
     },
-    ".agents/.rules/governance/architecture/README.md": {
-      "path": ".agents/.rules/governance/architecture/README.md",
+    ".agents/governance/architecture/README.md": {
+      "path": ".agents/governance/architecture/README.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "28d99b7857d68dcd310652e07b9f30c3843d8f76862ab6565edff5bd5500b141"
+      "checksum": "efdb4d186dc7404a4d0bcef8304edc19bc3f8e95c46d18a802da5ddce10ae136"
     },
     ".agents/.rules/governance/architecture/adoption-model.md": {
       "path": ".agents/.rules/governance/architecture/adoption-model.md",
@@ -72,6 +72,20 @@
       "links": [],
       "rule_ids": [],
       "checksum": "c933833a7f992a6a4d10847bfd3c394b9015bed0c58dbe71e3b874c676df1340"
+    },
+    ".agents/governance/architecture/how-to-architecture-extension.md": {
+      "path": ".agents/governance/architecture/how-to-architecture-extension.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "f4c3edf083cfa0bf3b27fc7e01741a52e7ae255f0fd6012a537a45f59b7ddf7e"
+    },
+    ".agents/governance/architecture/how-to-architecture.md": {
+      "path": ".agents/governance/architecture/how-to-architecture.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "b8a8313d12c3dda1e0ab02c78809a330ce48539f8f2e579ce4e6ca8450b08981"
     },
     ".agents/.rules/governance/architecture/migration-governance.md": {
       "path": ".agents/.rules/governance/architecture/migration-governance.md",
@@ -150,6 +164,13 @@
       "rule_ids": [],
       "checksum": "48c85b606bb25e91b324a93dcb20f5e5ecb7929004bcb816dd2ba3c88fc2d9b5"
     },
+    ".agents/governance/architecture/runtime-kernel.md": {
+      "path": ".agents/governance/architecture/runtime-kernel.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "555cdcbe96e4b83e8ea5e994e152c23dbb82db852bd9c07e05db9917b39ca5d1"
+    },
     ".agents/governance/architecture/survivability-analysis.md": {
       "path": ".agents/governance/architecture/survivability-analysis.md",
       "frontmatter": {},
@@ -167,6 +188,13 @@
       "links": [],
       "rule_ids": [],
       "checksum": "c45664a09bdc7b7c49836b956e85a2da750ec8f311845c084e3e7a56dff720ac"
+    },
+    ".agents/.rules/governance/core/architecture-law.md": {
+      "path": ".agents/.rules/governance/core/architecture-law.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "8ea4d0574247db1b58f91612fcdc05bf07a6878ff95c363df5a8d388411fbe2d"
     },
     ".agents/governance/core/bootstrap/agent-bootstrap.md": {
       "path": ".agents/governance/core/bootstrap/agent-bootstrap.md",
@@ -210,7 +238,7 @@
       },
       "links": [],
       "rule_ids": [],
-      "checksum": "692951b125dad60f9cef052c558085389aa50934f88ccfb2d1368e59aee07cec"
+      "checksum": "3860960c7e47956cec21c564c5db1aa17c9b1a0af005f0b17816c43d68a51a88"
     },
     ".agents/governance/core/resolution/profile-resolution-algorithm.md": {
       "path": ".agents/governance/core/resolution/profile-resolution-algorithm.md",
@@ -221,7 +249,7 @@
       },
       "links": [],
       "rule_ids": [],
-      "checksum": "1991209999fbfb20ab4ac99e5dce0056137583b898303f09f359507392a252fc"
+      "checksum": "c8e75c8754447bd29607b2c9fa32311bb1a2d796f899c5ca1a1af918470932ed"
     },
     ".agents/.rules/governance/delivery/README.md": {
       "path": ".agents/.rules/governance/delivery/README.md",
@@ -300,12 +328,12 @@
       "rule_ids": [],
       "checksum": "6004dcaa57a005dc6a786fad08c792bfeff752e8c64820758fe22a621ef2c606"
     },
-    ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md": {
-      "path": ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md",
+    ".agents/governance/delivery/workflows/workflow-pipelines.md": {
+      "path": ".agents/governance/delivery/workflows/workflow-pipelines.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "f3a5100aea38f6622b6c57e1ea196074e35000961df1db922daf355ed6ddfbba"
+      "checksum": "848adab5c4889d37bed3fcf8afd11ace527984e36e5b8367021f3d32ef720c18"
     },
     ".agents/.rules/governance/execution/README.md": {
       "path": ".agents/.rules/governance/execution/README.md",
@@ -314,26 +342,56 @@
       "rule_ids": [],
       "checksum": "0908ea683191504f3196fb39dec46fd7e4b461c4342b43b22fb811904ff0e8be"
     },
-    ".agents/.rules/governance/execution/approvals/approval-policy.md": {
-      "path": ".agents/.rules/governance/execution/approvals/approval-policy.md",
+    ".agents/governance/execution/approvals/approval-policy.md": {
+      "path": ".agents/governance/execution/approvals/approval-policy.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "135abb976df9d7b88abe9896f5eba124a5006d150297ba34fb44f66a44863217"
+      "checksum": "887f2bac14a3713016ae55b921c05d7aedea504cce86a1d57d2a7654bab8c0e9"
     },
-    ".agents/.rules/governance/execution/hooks/hooks-policy.md": {
-      "path": ".agents/.rules/governance/execution/hooks/hooks-policy.md",
-      "frontmatter": {},
+    ".agents/governance/execution/execution-lifecycle.md": {
+      "path": ".agents/governance/execution/execution-lifecycle.md",
+      "frontmatter": {
+        "description": "\"Execution Lifecycle \u2014 Agent Harness Execution Substrate\"",
+        "version": "1.0.0"
+      },
       "links": [],
       "rule_ids": [],
-      "checksum": "9d77b67696d4f9ef4c3f9a49aab08878ec66920bb587ee931cf0b79d7a82de26"
+      "checksum": "dd05291610a87f44120f552c74a76ad653940056304dea6092a4dab58fcf9f79"
     },
-    ".agents/.rules/governance/execution/policy/execution-policy.md": {
-      "path": ".agents/.rules/governance/execution/policy/execution-policy.md",
+    ".agents/governance/execution/execution-substrate-architecture.md": {
+      "path": ".agents/governance/execution/execution-substrate-architecture.md",
+      "frontmatter": {
+        "description": "\"Execution Substrate Architecture \u2014 Unified AI SDLC Runtime\"",
+        "version": "1.0.0"
+      },
+      "links": [],
+      "rule_ids": [],
+      "checksum": "f742ab36dafc9377c7da80622b0a70145cb6d5e60ff52bc8af3641d3b21571b0"
+    },
+    ".agents/governance/execution/hooks/hooks-policy.md": {
+      "path": ".agents/governance/execution/hooks/hooks-policy.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "eaa1b0790863c79a4350d919ef2eb32eabaf7aaebd1a94e64ab52c04dfb95d2a"
+      "checksum": "47cde8737b408714e6437528061d3947b89cb0df299b9192dd4900e6ac0e78e4"
+    },
+    ".agents/governance/execution/policy/execution-policy.md": {
+      "path": ".agents/governance/execution/policy/execution-policy.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "ec068087f7d029c051b05e5fcc3447e6d629a5e44ba0e5b49caeeb0d45b2c53a"
+    },
+    ".agents/governance/execution/replay-lifecycle.md": {
+      "path": ".agents/governance/execution/replay-lifecycle.md",
+      "frontmatter": {
+        "description": "\"Replay Lifecycle \u2014 Agent Harness Execution Substrate\"",
+        "version": "1.0.0"
+      },
+      "links": [],
+      "rule_ids": [],
+      "checksum": "9bd60eb26c740a2c7753e1da5becc2ccb9787897314822bc2b15e66ecf472a51"
     },
     ".agents/.rules/governance/execution/routing/README.md": {
       "path": ".agents/.rules/governance/execution/routing/README.md",
@@ -342,22 +400,288 @@
       "rule_ids": [],
       "checksum": "3984700c3d87cdecf2493893387a42946451459ed06925d39865447704097a2a"
     },
-    ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md": {
-      "path": ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md",
+    ".agents/governance/execution/routing/prompt-to-governance-flow.md": {
+      "path": ".agents/governance/execution/routing/prompt-to-governance-flow.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "170f439984b0997fefd3f973cac98d08cc9ef7a6eeab2e0cace7149122f44a67"
+      "checksum": "e6a2b99501b1d2fea8bc68225621c480dc477a2df75eed1929a8e335277f9c96"
     },
-    ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md": {
-      "path": ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md",
+    ".agents/governance/execution/sandbox/sandbox-boundary-policy.md": {
+      "path": ".agents/governance/execution/sandbox/sandbox-boundary-policy.md",
       "frontmatter": {
         "description": "\"Agent Code Execution Sandbox Boundaries\"",
-        "version": "3.0.0"
+        "version": "1.0.0"
       },
       "links": [],
       "rule_ids": [],
-      "checksum": "c562cc5c998af7224a37d821327e0828a137c987c26eea70e7234b832920d66c"
+      "checksum": "1137e79552cbdad6f491370a3622379cd7103635e621968a3d4ab7de4760b7c8"
+    },
+    ".agents/.rules/governance/framework-dictionary/README.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/README.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "a1b0af81c4218059714cbdd472a09274ccceb8c3b63e02f5f3b004266da88224"
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/daemon.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/infrastructure/daemon.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "8cf0f4d64394371078b719723b21bfb6f4b0c3bb03a2e484810ec1201aba610c"
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/pipeline.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/infrastructure/pipeline.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "6b7bfaeaeaf6c2792b65f46a29082dca5d36a5aee8ba8246a843362f7d4abd96"
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/runtime.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/infrastructure/runtime.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "ac35e03c2ee5004d1561c9a0d8910aa0aed3da9f78bef667457f29648dcc3b38"
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/sandbox.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/infrastructure/sandbox.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "5d6f41ce27e5fec46c2531c48bde44e529197830081680df2997f6cd0079d097"
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/scheduler.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/infrastructure/scheduler.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "ddbe0feceaf91171bddde63c9611fd2694eb573a56901147738b093e1b93816d"
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/support.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/infrastructure/support.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "99f7c4072b1a8d0c7f620a4fee037c3e13791333a8f93310e8e2a3714d4fd88d"
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/worker.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/infrastructure/worker.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "039de2970858c343aa2c40ff22dddd094881f23a0550d2201fa17e1d0fbe142b"
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/adapter.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/javascript/adapter.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "c142fd50ebc19ca2200e9dc3776bf1d821a74ec80bba40de7a1be8c47bb2515c"
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/bundler.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/javascript/bundler.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "5a366c0229fb921008eece831dee023ea23a85b56db86fcfcbd762b6bab3172e"
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/compiler.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/javascript/compiler.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "36821354024c14aef4321f5b697a3c80271ebb7e6413c50b18cadbefaffc55cb"
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/loader.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/javascript/loader.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "9cce9dccefc9e16977a0b79cf415b8219a8f2a244a21925458adaea632d6e2fe"
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/middleware.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/javascript/middleware.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "fd41926c5c5161bbc86a5925b0e90a24ff9f143f6681224491f4ce8b3df303b8"
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/plugin.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/javascript/plugin.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "88b7fd9a5d4ed64488b89c8be79932291c6493e0db2fe24171d7bc00a2504d70"
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/resolver.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/javascript/resolver.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "958ddd0893f28798d29c5771509aec601cef9a5848640e48700da41e08ca6c07"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/command.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/command.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "d547c2aa6fe1ba352878eeb7d3a468560ba03a9e546c59e3a018f2f8c6d91853"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/contract.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/contract.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "2af85eb2ed409850008eaa251dcb726198e59118de20e68f4384d2b2a57b49bf"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/controller.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/controller.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "17aa4d252f2718998dfce7b60ba0def759320c670de2d739d3cdbf4a4cd3b8e6"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/diagnostic.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/diagnostic.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "056dece6468a8f30409510fd690219ef86b5201671bc9d62c66362fef5eb0176"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/domain.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/domain.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "d0830dbca7d59c4c22a86b129e13086b0e6f6d50ebff73001b2d9d0256462d1c"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/dto.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/dto.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "4fe3913a7907c000824192fe25c7952612c217788b11158fbe18677ae11c4314"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/entity-manager.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/entity-manager.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "5f4fcdc136378c9f8f3e761535df17a833b6239e1b0a105297dfce799f5febbb"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event-listener.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/event-listener.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "2d420904846f43841212ab4b702d15e14c41d8d0e7fa3053648a1e1b5b27b551"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event-subscriber.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/event-subscriber.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "3d88abcee94b832e0dcc4129265326e66de4759781484479b8bce6be3e9b9555"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/event.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "0b8906d9706622d360cab121d638f2d6bcb154590c838919555b6b6471151dcd"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/facade.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/facade.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "8a85b6a82ea480e08c0e204cf9bd3f829c5d4b174b57de7124817a669753d25f"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/guard.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/guard.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "719f9182744ef2481f3a4a1954bb3ee6df908e0e1753ed3e561963f2f18135a5"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/kernel.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/kernel.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "09421860db2641f1fd23fd6fe0f220e1a169f97730b65e26967acd144c9eed6f"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/middleware.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/middleware.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "6752cac34c0a6e2894e86e5bbb7921a1906f5226d274e28b03a819eaee544d01"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/migration.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/migration.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "b8671014ff2a78346b655587038e091116f9691e45b1ff7467a5921cf8fa1ea9"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/normalizer.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/normalizer.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "d7cad958776c136204e88f35afd478eb2fed8c40fc285ed831630ffe68926d2a"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/policy.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/policy.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "08e2cc2219be0523ca41b05e0ea3f87239af20131debb1bc813548587fb4be30"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/query-builder.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/query-builder.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "bf41a2846be581dd53cf973f56bd4c8b6ba1a6be29f35805665dd26ee0fdd4d7"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/repository.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/repository.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "88f816276b48e47e8a05ce82bf9e8db853efc56e3c4d2f61313ea07a9b7c9597"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/seeder.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/seeder.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "2a498da7a4a5cb6906537a356835b1f287eee53b36ce0961a96ca6adc915ddee"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/serializer.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/serializer.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "d44ff6650576d16faad2eaa5c3715ee5ca2447454c175a379bcafd390d112b45"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/service-provider.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/service-provider.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "f93337a8b82382744023c985383250fc731b51cfe4632a87b6de1186d33d72eb"
+    },
+    ".agents/.rules/governance/framework-dictionary/php/value-object.md": {
+      "path": ".agents/.rules/governance/framework-dictionary/php/value-object.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "e9cccd21cf5d9a9eecb3688712393eea97fc94e43815c7ab54b3a6382208ff1f"
     },
     ".agents/.rules/governance/integrations/README.md": {
       "path": ".agents/.rules/governance/integrations/README.md",
@@ -366,22 +690,22 @@
       "rule_ids": [],
       "checksum": "490bcfa59070541fe294078cad6a4d0e86eada80d4bf621aaa4e36546181a2c2"
     },
-    ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md": {
-      "path": ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md",
+    ".agents/governance/integrations/mcp/mcp-integration-policy.md": {
+      "path": ".agents/governance/integrations/mcp/mcp-integration-policy.md",
       "frontmatter": {
         "description": "\"Model Context Protocol (MCP) Integration Policy\"",
         "version": "1.0.0"
       },
       "links": [],
       "rule_ids": [],
-      "checksum": "23fca41daad2fce1a72ee9e72d9d8487e2ffc8ea54bd556966ef72a235bf864b"
+      "checksum": "bda60f1017ea3b2fe67011bf54db414f4099dc26073f54a364660dd67ec8fdac"
     },
-    ".agents/.rules/governance/integrations/platforms/platform-compatibility.md": {
-      "path": ".agents/.rules/governance/integrations/platforms/platform-compatibility.md",
+    ".agents/governance/integrations/platforms/platform-compatibility.md": {
+      "path": ".agents/governance/integrations/platforms/platform-compatibility.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "49d6c19514e1026d22dea609fe526d5f9f2328705b8088b7a7f1887ad1b367a1"
+      "checksum": "4213ae86f47ef03d6743251423d469eaf6f0d512111863c97ad82fe9a6b937f2"
     },
     ".agents/.rules/governance/intelligence/README.md": {
       "path": ".agents/.rules/governance/intelligence/README.md",
@@ -390,82 +714,82 @@
       "rule_ids": [],
       "checksum": "24b8d075facda9048349a4d4e7d77e7c592aacae2faf1157d782047ec9f4bfea"
     },
-    ".agents/.rules/governance/intelligence/context/artifact-contract.md": {
-      "path": ".agents/.rules/governance/intelligence/context/artifact-contract.md",
+    ".agents/governance/intelligence/context/artifact-contract.md": {
+      "path": ".agents/governance/intelligence/context/artifact-contract.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "68ebf4ad0b565adf4b097b88d33632f99b3ef644905f51a0ee364e8b51de4554"
+      "checksum": "1e5f1d44ec6bd9cb42514127354ae30d64aaaf09a7aee4406ee27af66f9a0aae"
     },
-    ".agents/.rules/governance/intelligence/context/artifact-standard.md": {
-      "path": ".agents/.rules/governance/intelligence/context/artifact-standard.md",
+    ".agents/governance/intelligence/context/artifact-standard.md": {
+      "path": ".agents/governance/intelligence/context/artifact-standard.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "c32c5f5bb5d3a8a9595160159f2c9a2fc0155714e45f5f9683972c73a5f2ee22"
+      "checksum": "cd13359095b036346a149fba50f5f8bd73604c3873249d384feb370f3087f687"
     },
-    ".agents/.rules/governance/intelligence/context/context-management.md": {
-      "path": ".agents/.rules/governance/intelligence/context/context-management.md",
+    ".agents/governance/intelligence/context/context-management.md": {
+      "path": ".agents/governance/intelligence/context/context-management.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "621b3d5570c8c7427d873ffc824b902e7f8a7d657042f29b4171703055c76d59"
+      "checksum": "d9eb0d279a4c49e5714729a80ea4fc3bc0b9b42b81fccf9980d3308c3d83d4e0"
     },
-    ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md": {
-      "path": ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md",
+    ".agents/governance/intelligence/context/subagent-delegation-policy.md": {
+      "path": ".agents/governance/intelligence/context/subagent-delegation-policy.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "28de8f72887e76d674d785b902d0654e039269919de87b8458c6ecd81ac4784b"
+      "checksum": "8b2561e1ea7237dc7cfa837d149ff04b209d9d0cfbb8a62415f9caafa9e0e92c"
     },
-    ".agents/.rules/governance/intelligence/context/system-rules.md": {
-      "path": ".agents/.rules/governance/intelligence/context/system-rules.md",
+    ".agents/governance/intelligence/context/system-rules.md": {
+      "path": ".agents/governance/intelligence/context/system-rules.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "acc33f7e6646b7cdc97a0595e71949f81b8907c7966a84436c0e4746db05c306"
+      "checksum": "5043befc73809360cb6b4e6bc430d24ed224cba6838b8b07cc397d43777923a3"
     },
-    ".agents/.rules/governance/intelligence/context/tooling-integration.md": {
-      "path": ".agents/.rules/governance/intelligence/context/tooling-integration.md",
+    ".agents/governance/intelligence/context/tooling-integration.md": {
+      "path": ".agents/governance/intelligence/context/tooling-integration.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "6a5d3b0a1c1ddc6e74bf5e0979b6d46395dd26dbac1bbfd029020f923fd9a6ec"
+      "checksum": "e7290ccfd34f4536f0a06f14a293523d7a978c5ba1a9d1410e4efb08e2ef5f51"
     },
-    ".agents/.rules/governance/intelligence/learning/continuous-learning.md": {
-      "path": ".agents/.rules/governance/intelligence/learning/continuous-learning.md",
+    ".agents/governance/intelligence/learning/continuous-learning.md": {
+      "path": ".agents/governance/intelligence/learning/continuous-learning.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "8f0ab5525edd7666c1d9bd973e8e0060c41ec35e5f324277ea1348d500eeb609"
+      "checksum": "aaaa6cd3a6562a6fea898764ab22e0c81fe5f484f65bdc878324e64e80bfa843"
     },
-    ".agents/.rules/governance/intelligence/learning/instincts-policy.md": {
-      "path": ".agents/.rules/governance/intelligence/learning/instincts-policy.md",
+    ".agents/governance/intelligence/learning/instincts-policy.md": {
+      "path": ".agents/governance/intelligence/learning/instincts-policy.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "1c94c9f8b21d7f7d8ecab5483fccbd455019b04df2cda8d59d03b32ea9501b96"
+      "checksum": "c5ae7fae4d652ea240b1e0219601b829fa9edbc99a7fbd7c3e51e9818a2e21be"
     },
-    ".agents/.rules/governance/intelligence/learning/metrics-standard.md": {
-      "path": ".agents/.rules/governance/intelligence/learning/metrics-standard.md",
+    ".agents/governance/intelligence/learning/metrics-standard.md": {
+      "path": ".agents/governance/intelligence/learning/metrics-standard.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "5bbcadd1159ea755e47172b9de29cd738121f053ffa26ebd1bd7af560df8575c"
+      "checksum": "e4587d7f3843a9eab4bfbf4cd2868da185e19c01b8f4732349ce25ea59349b3f"
     },
-    ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md": {
-      "path": ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md",
+    ".agents/governance/intelligence/memory/memory-lifecycle.md": {
+      "path": ".agents/governance/intelligence/memory/memory-lifecycle.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "7a9bd6528236c2588d93b21ce97b5d0dcbeeecb5eab920492a2e1b0e2b9e5244"
+      "checksum": "75ef134ba3adc729788ca7aea371914af6df85d70ed992f08f82777a0de9923d"
     },
-    ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md": {
-      "path": ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md",
+    ".agents/governance/intelligence/memory/universal-memory-standard.md": {
+      "path": ".agents/governance/intelligence/memory/universal-memory-standard.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "9dc4a4a19aa5c74a7232e83344523f9f8610c1eb075d0670692862dad13fb1c3"
+      "checksum": "1923513670f8880730ffe1b6590f50d0f18acd445ec69aa6b1e6f0b48bcf9774"
     },
     ".agents/.rules/governance/intelligence/memory/v3-intelligence-lifecycle.md": {
       "path": ".agents/.rules/governance/intelligence/memory/v3-intelligence-lifecycle.md",
@@ -481,19 +805,19 @@
       "rule_ids": [],
       "checksum": "b653b783ba63e04e408df7749895ac492b7417539f64efa05369c82b53cd24b7"
     },
-    ".agents/.rules/governance/product/standards/product-management-standard.md": {
-      "path": ".agents/.rules/governance/product/standards/product-management-standard.md",
+    ".agents/governance/product/standards/product-management-standard.md": {
+      "path": ".agents/governance/product/standards/product-management-standard.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "b02cd012d9b5322f74a82117194b168fd25f81ca032f7ac55eb14c9c7c20cde2"
+      "checksum": "b4ee272727af3674a71f58979611151c96ea2d76736298351596761d84d1919b"
     },
-    ".agents/.rules/governance/profiles/README.md": {
-      "path": ".agents/.rules/governance/profiles/README.md",
+    ".agents/governance/profiles/README.md": {
+      "path": ".agents/governance/profiles/README.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "c4d2afc69223dcb07fec71e9262214c6253cd59673c964fe722a128784ea23db"
+      "checksum": "a551412e8798d6d109b68ab0a1e8b91e5e7b80fd25f738491e98e3d3ff9a3d2b"
     },
     ".agents/.rules/governance/profiles/architecture/feature-first.md": {
       "path": ".agents/.rules/governance/profiles/architecture/feature-first.md",
@@ -588,19 +912,54 @@
       "rule_ids": [],
       "checksum": "88f224825e6d70c2233d87045fa6a4d124b7f21d0afbe0462b2c8975a7176fa0"
     },
-    ".agents/.rules/governance/profiles/languages/nodejs.md": {
-      "path": ".agents/.rules/governance/profiles/languages/nodejs.md",
+    ".agents/governance/profiles/languages/nodejs.md": {
+      "path": ".agents/governance/profiles/languages/nodejs.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "e75cfa716d2ab1c30db8d9a0ad2a4baa0edc5014d53ef469c9640651ff3b02e1"
+      "checksum": "344447f9966dbdeee5e53593e64a612dc452bd892a26426d0f165910d058ba10"
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/clean-code.md": {
+      "path": ".agents/.rules/governance/profiles/languages/php.d/clean-code.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "3bb03b600280473b7227f2693a4ee0d690ed7adeda8a1adc81e883995db08888"
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/code-style.md": {
+      "path": ".agents/.rules/governance/profiles/languages/php.d/code-style.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "0c5fb03abcddc9a56bc6323cb47d9dd0083040341b9bc2a3f2ded976cbc90942"
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/coding-standards.md": {
+      "path": ".agents/.rules/governance/profiles/languages/php.d/coding-standards.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "b11c6103071881545aaeee3581d17a16d133d326c1b112783f0af2268157b191"
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-attributes-di.md": {
+      "path": ".agents/.rules/governance/profiles/languages/php.d/modern-php-attributes-di.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "c2d0cb97f8e7dc8a3c4b68e2db6bb098d39a195c68b720c1bdb4e2921e8ea636"
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-features.md": {
+      "path": ".agents/.rules/governance/profiles/languages/php.d/modern-php-features.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "0f01cdad5e9b16f1e1f82db7f314a16941f610ee3c04add4a0bdea1c13fa0900"
     },
     ".agents/.rules/governance/profiles/languages/php.md": {
       "path": ".agents/.rules/governance/profiles/languages/php.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "e94c74ed252455f80ba9127bdf31e75ac7ae2f0662f1dcbc59ff6d83674db65a"
+      "checksum": "e3495760219a8ef3256ba1060bc5ec5eeedf33856d8f1b40e19e4e6a05ab6637"
     },
     ".agents/.rules/governance/profiles/languages/typescript.md": {
       "path": ".agents/.rules/governance/profiles/languages/typescript.md",
@@ -651,12 +1010,61 @@
       "rule_ids": [],
       "checksum": "81ea77e1a372730fc36b0ba88f9b3919c3fed18bb4c5ede35d85f7f53f2affc2"
     },
+    ".agents/.rules/governance/profiles/project-types/framework.d/architecture.md": {
+      "path": ".agents/.rules/governance/profiles/project-types/framework.d/architecture.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "dac58279bed0e430efeedcd8f6efcf67580b59a12d07f8b67beceb930f8e34f3"
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/code-review.md": {
+      "path": ".agents/.rules/governance/profiles/project-types/framework.d/code-review.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "b55e47ebfcff4555ff09131f5cead1c0291f649af8fd2a50540419b103f16b8b"
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/design-components.md": {
+      "path": ".agents/.rules/governance/profiles/project-types/framework.d/design-components.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "66fcec1ca17600ba7674e76575139e3c64ef091e7114d282ca40bf6f3cbad007"
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/performance.md": {
+      "path": ".agents/.rules/governance/profiles/project-types/framework.d/performance.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "fee376823e52854432c3103b35445c9ac51714a70c87efb48b3bcd3d21d82c5c"
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/production-readiness.md": {
+      "path": ".agents/.rules/governance/profiles/project-types/framework.d/production-readiness.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "b8e2fe6048f394810365ba43c3db22028ba08ab7f1756b3412909281fbfe232a"
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/security.md": {
+      "path": ".agents/.rules/governance/profiles/project-types/framework.d/security.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "e146cacb3c09c3b1e695b51aa1d44fec273773f6be029fee1c00ba2156e2cf0c"
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/unit-test.md": {
+      "path": ".agents/.rules/governance/profiles/project-types/framework.d/unit-test.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "976d328beb1731ec1d707fb842fa29fe9ebc24c8265b5808c0a89f231861acda"
+    },
     ".agents/.rules/governance/profiles/project-types/framework.md": {
       "path": ".agents/.rules/governance/profiles/project-types/framework.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "d2c8c2857dda50fd73f362a9e3549d62cc122579c6d6f8dfe3b03a165d25b507"
+      "checksum": "b39d447ebac2091918a2de0fb7a18779569a1e3604f4293b072a9b9235b6424a"
     },
     ".agents/.rules/governance/profiles/project-types/infrastructure.md": {
       "path": ".agents/.rules/governance/profiles/project-types/infrastructure.md",
@@ -700,26 +1108,26 @@
       "rule_ids": [],
       "checksum": "1a42c16908175963f9373891cf634f3a0718ba26c119458d10a5d96872500847"
     },
-    ".agents/.rules/governance/profiles/roles/engineering-reviewer.md": {
-      "path": ".agents/.rules/governance/profiles/roles/engineering-reviewer.md",
+    ".agents/governance/profiles/roles/engineering-reviewer.md": {
+      "path": ".agents/governance/profiles/roles/engineering-reviewer.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "7d0da55282ff24ceef00e9d0b908d8b0329f987cf9ee9b1d74a128399d7df854"
+      "checksum": "d79a935ca4c5b171efedf2490dd72f8d18f0c7da247ad998fcc961dd07958dcb"
     },
-    ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md": {
-      "path": ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md",
+    ".agents/governance/profiles/roles/legal-executive-reviewer.md": {
+      "path": ".agents/governance/profiles/roles/legal-executive-reviewer.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "5160c2622b624399511bcfeb1322fc9f7b068e5ec2cb9f6c8b1e43ba47077b53"
+      "checksum": "c6a182863a6c0e55ab6634f355c236df48ae1966f465deab8c998c7c42b6302b"
     },
-    ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md": {
-      "path": ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md",
+    ".agents/governance/profiles/roles/ux-ui-reviewer.md": {
+      "path": ".agents/governance/profiles/roles/ux-ui-reviewer.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "e0f4d77049243199834251f1c066744aeaff47ba2056350476a772019617970f"
+      "checksum": "abef3eadd3e30ca896d25ab4f7caeba01dfc6759b1102a7de6afb2cb423dfc26"
     },
     ".agents/.rules/governance/security/README.md": {
       "path": ".agents/.rules/governance/security/README.md",
@@ -777,12 +1185,12 @@
       "rule_ids": [],
       "checksum": "1072a30cb7c13c03c4f6f83099d90f6ee4487dc5f902c376300b1d757e09828b"
     },
-    ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md": {
-      "path": ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md",
+    ".agents/governance/security/tool-and-plugin-capability-isolation.md": {
+      "path": ".agents/governance/security/tool-and-plugin-capability-isolation.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "2a783d7fc637838bf202358b0e700f72991264d451e877e58a871678702c9828"
+      "checksum": "851906dc3852cf22fee86f22cdb2ab26781d868f678ccf09df4c66810d88263b"
     },
     ".agents/.rules/governance/security/vulnerability-and-incident-response.md": {
       "path": ".agents/.rules/governance/security/vulnerability-and-incident-response.md",
@@ -798,12 +1206,12 @@
       "rule_ids": [],
       "checksum": "8e7caaf6924333e5eba6c2e009c311c51ffdc976118b67c67be6007f745b2211"
     },
-    ".agents/.rules/governance/skills/contract/skill-contract.md": {
-      "path": ".agents/.rules/governance/skills/contract/skill-contract.md",
+    ".agents/governance/skills/contract/skill-contract.md": {
+      "path": ".agents/governance/skills/contract/skill-contract.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "d2877ab50c0500da11b514425c16e45cba2ad7e1f6780f6c61d56df61557b66a"
+      "checksum": "a875c6af64d326601b162156c6ac42e385f627017bef0427c259ee77de604e37"
     },
     ".agents/.rules/governance/standards/README.md": {
       "path": ".agents/.rules/governance/standards/README.md",
@@ -819,33 +1227,47 @@
       "rule_ids": [],
       "checksum": "1ece177197a369703fd53a5253bdbc7dad40932c10d9c7305688fd3bdc20aabe"
     },
-    ".agents/.rules/governance/standards/coding/codex-usage-policy.md": {
-      "path": ".agents/.rules/governance/standards/coding/codex-usage-policy.md",
+    ".agents/governance/standards/coding/codex-usage-policy.md": {
+      "path": ".agents/governance/standards/coding/codex-usage-policy.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "9e579ec8f08d4d34a22a3ef425d5ebc0d647763c041e5f40731a6b96cb66665e"
+      "checksum": "8f3fbdc36a385141a91ab2fc694973c5a16aa8ed271de0d87dae358fdab52a5b"
     },
-    ".agents/.rules/governance/standards/coding/how-to-coding-standards.md": {
-      "path": ".agents/.rules/governance/standards/coding/how-to-coding-standards.md",
+    ".agents/governance/standards/coding/how-to-clean-code.md": {
+      "path": ".agents/governance/standards/coding/how-to-clean-code.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "2b487fb2eb3757d801c0500147b45dcd6a36f7879fb4a540afe90da7b929416d"
+      "checksum": "3840251041c4ed158b62fa46cd328a857128cbb8c5e087af1f59f94a7e5bf30e"
     },
-    ".agents/.rules/governance/standards/coding/naming-standard.md": {
-      "path": ".agents/.rules/governance/standards/coding/naming-standard.md",
+    ".agents/governance/standards/coding/how-to-code-style.md": {
+      "path": ".agents/governance/standards/coding/how-to-code-style.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "d0a489a2930d5604a03858a6a480af6f7a0665c860cbdae9c4cfd5968790fc62"
+      "checksum": "6fb67071d8df93602746f55b1f1e5462dd664db6023380bd45b368fd4369f25e"
+    },
+    ".agents/governance/standards/coding/how-to-coding-standards.md": {
+      "path": ".agents/governance/standards/coding/how-to-coding-standards.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "6369cd51f9d879a2a0662ccc92904c8deb49ef4ef2295bedcb770a2259200e62"
+    },
+    ".agents/governance/standards/coding/naming-standard.md": {
+      "path": ".agents/governance/standards/coding/naming-standard.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "5f84ce107290afd7d44dacf53c6126f77be3a3773f99d12333acd5943b222a36"
     },
     ".agents/governance/standards/documentation/evidence-model.md": {
       "path": ".agents/governance/standards/documentation/evidence-model.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "083171a4fca543e7f05aa5964ea7296b30046f2795036893bd21078224b15338"
+      "checksum": "084dbcc9dc1f729c532a4ccdf4ce6c9b2e8edc250a752b0fac58e27dad8c3eb1"
     },
     ".agents/.rules/governance/standards/documentation/how-to-document-flow.md": {
       "path": ".agents/.rules/governance/standards/documentation/how-to-document-flow.md",
@@ -889,12 +1311,19 @@
       "rule_ids": [],
       "checksum": "682b11fd7d301b61e7533f237e10398d4eceb02d2e2ffa4fed8a72b8dcad4ae6"
     },
-    ".agents/.rules/governance/standards/governance/governance-authoring-standard.md": {
-      "path": ".agents/.rules/governance/standards/governance/governance-authoring-standard.md",
+    ".agents/.rules/governance/standards/governance/finding-lifecycle.md": {
+      "path": ".agents/.rules/governance/standards/governance/finding-lifecycle.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "ca63d690c7fe9bd9b0df0b833fd8a795808cabaa36f412a504fd99409d299226"
+      "checksum": "fbe7d49552a5038846488ff496a8a45ea1e73497481fd5f0720d86ee76e196b4"
+    },
+    ".agents/governance/standards/governance/governance-authoring-standard.md": {
+      "path": ".agents/governance/standards/governance/governance-authoring-standard.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "b6d85f4531014b52de2102468b8330ca54c8fc48d84e1fff724c0fba93ec7679"
     },
     ".agents/.rules/governance/standards/governance/governance-evolution-policy.md": {
       "path": ".agents/.rules/governance/standards/governance/governance-evolution-policy.md",
@@ -903,39 +1332,48 @@
       "rule_ids": [],
       "checksum": "11bc9c9fec8bda4fc4adf05bdccab34378598e142219ba548802cea79db74445"
     },
-    ".agents/.rules/governance/standards/review/how-to-code-review.md": {
-      "path": ".agents/.rules/governance/standards/review/how-to-code-review.md",
+    ".agents/governance/standards/review/how-to-code-review.md": {
+      "path": ".agents/governance/standards/review/how-to-code-review.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "24abd6da251c74d2a80faaab67cf18565e00d503a0889aa337cc14824a34b3b9"
+      "checksum": "09a806f08aa79321ec5a582c17c2ac7d78253ca19f9adca2f9ec449e68b841bd"
     },
-    ".agents/.rules/governance/standards/review/how-to-strict-review.md": {
-      "path": ".agents/.rules/governance/standards/review/how-to-strict-review.md",
+    ".agents/governance/standards/review/how-to-strict-review.md": {
+      "path": ".agents/governance/standards/review/how-to-strict-review.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "7f97a37f827bce35233b1eba3a867b35f0e5740e726541d3a22afd58016c4c59"
+      "checksum": "9850f828de17e474fa9cb096993673eb580fb179a71e43b382bcc0e92b637b23"
     },
-    ".agents/.rules/governance/standards/review/recursive-review-contract.md": {
-      "path": ".agents/.rules/governance/standards/review/recursive-review-contract.md",
+    ".agents/governance/standards/review/recursive-review-contract.md": {
+      "path": ".agents/governance/standards/review/recursive-review-contract.md",
       "frontmatter": {},
       "links": [],
       "rule_ids": [],
-      "checksum": "5ecc6a2604df38b3fa2a1cb8b46d508c90b9f3851d66d266a0b15b515f88a423"
+      "checksum": "e43137e0220bad390bf1b4ae6f17b841d34460db67bbfca078772e0c961f92c5"
+    },
+    ".agents/governance/standards/testing/how-to-unit-test.md": {
+      "path": ".agents/governance/standards/testing/how-to-unit-test.md",
+      "frontmatter": {},
+      "links": [],
+      "rule_ids": [],
+      "checksum": "76ebc1d57c061d066837cfc4ed6162bdc846eb235b628920c4bb11dfdfa5528b"
     }
   },
   "graph": {
     ".agents/.rules/governance/README.md": [],
     ".agents/.rules/governance/agents/README.md": [],
-    ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md": [],
-    ".agents/.rules/governance/agents/roles/agent-roles.md": [],
+    ".agents/governance/agents/orchestration/society-of-mind-pattern.md": [],
+    ".agents/governance/agents/roles/agent-roles.md": [],
     ".agents/.rules/governance/architecture/ARCHITECTURE.md": [],
-    ".agents/.rules/governance/architecture/README.md": [],
+    ".agents/governance/architecture/README.md": [],
     ".agents/.rules/governance/architecture/adoption-model.md": [],
     ".agents/.rules/governance/architecture/architecture-standard.md": [],
     ".agents/.rules/governance/architecture/contract-linting.md": [],
     ".agents/.rules/governance/architecture/execution-profiles.md": [],
+    ".agents/governance/architecture/how-to-architecture-extension.md": [],
+    ".agents/governance/architecture/how-to-architecture.md": [],
     ".agents/.rules/governance/architecture/migration-governance.md": [],
     ".agents/.rules/governance/architecture/profiles/README.md": [],
     ".agents/.rules/governance/architecture/profiles/frameworks/express.md": [],
@@ -947,8 +1385,10 @@
     ".agents/.rules/governance/architecture/profiles/languages/php.md": [],
     ".agents/.rules/governance/architecture/profiles/languages/typescript.md": [],
     ".agents/.rules/governance/architecture/runtime-hardening.md": [],
+    ".agents/governance/architecture/runtime-kernel.md": [],
     ".agents/governance/architecture/survivability-analysis.md": [],
     ".agents/governance/core/README.md": [],
+    ".agents/.rules/governance/core/architecture-law.md": [],
     ".agents/governance/core/bootstrap/agent-bootstrap.md": [],
     ".agents/governance/core/bootstrap/canonical-bootstrap-lifecycle.md": [],
     ".agents/governance/core/flags/feature-flags.md": [],
@@ -965,33 +1405,74 @@
     ".agents/.rules/governance/delivery/operations/staging-smoke-checklist.md": [],
     ".agents/.rules/governance/delivery/release/advanced-deployment-policy.md": [],
     ".agents/.rules/governance/delivery/release/release-and-rollback-policy.md": [],
-    ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md": [],
+    ".agents/governance/delivery/workflows/workflow-pipelines.md": [],
     ".agents/.rules/governance/execution/README.md": [],
-    ".agents/.rules/governance/execution/approvals/approval-policy.md": [],
-    ".agents/.rules/governance/execution/hooks/hooks-policy.md": [],
-    ".agents/.rules/governance/execution/policy/execution-policy.md": [],
+    ".agents/governance/execution/approvals/approval-policy.md": [],
+    ".agents/governance/execution/execution-lifecycle.md": [],
+    ".agents/governance/execution/execution-substrate-architecture.md": [],
+    ".agents/governance/execution/hooks/hooks-policy.md": [],
+    ".agents/governance/execution/policy/execution-policy.md": [],
+    ".agents/governance/execution/replay-lifecycle.md": [],
     ".agents/.rules/governance/execution/routing/README.md": [],
-    ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md": [],
-    ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md": [],
+    ".agents/governance/execution/routing/prompt-to-governance-flow.md": [],
+    ".agents/governance/execution/sandbox/sandbox-boundary-policy.md": [],
+    ".agents/.rules/governance/framework-dictionary/README.md": [],
+    ".agents/.rules/governance/framework-dictionary/infrastructure/daemon.md": [],
+    ".agents/.rules/governance/framework-dictionary/infrastructure/pipeline.md": [],
+    ".agents/.rules/governance/framework-dictionary/infrastructure/runtime.md": [],
+    ".agents/.rules/governance/framework-dictionary/infrastructure/sandbox.md": [],
+    ".agents/.rules/governance/framework-dictionary/infrastructure/scheduler.md": [],
+    ".agents/.rules/governance/framework-dictionary/infrastructure/support.md": [],
+    ".agents/.rules/governance/framework-dictionary/infrastructure/worker.md": [],
+    ".agents/.rules/governance/framework-dictionary/javascript/adapter.md": [],
+    ".agents/.rules/governance/framework-dictionary/javascript/bundler.md": [],
+    ".agents/.rules/governance/framework-dictionary/javascript/compiler.md": [],
+    ".agents/.rules/governance/framework-dictionary/javascript/loader.md": [],
+    ".agents/.rules/governance/framework-dictionary/javascript/middleware.md": [],
+    ".agents/.rules/governance/framework-dictionary/javascript/plugin.md": [],
+    ".agents/.rules/governance/framework-dictionary/javascript/resolver.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/command.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/contract.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/controller.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/diagnostic.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/domain.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/dto.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/entity-manager.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/event-listener.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/event-subscriber.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/event.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/facade.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/guard.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/kernel.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/middleware.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/migration.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/normalizer.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/policy.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/query-builder.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/repository.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/seeder.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/serializer.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/service-provider.md": [],
+    ".agents/.rules/governance/framework-dictionary/php/value-object.md": [],
     ".agents/.rules/governance/integrations/README.md": [],
-    ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md": [],
-    ".agents/.rules/governance/integrations/platforms/platform-compatibility.md": [],
+    ".agents/governance/integrations/mcp/mcp-integration-policy.md": [],
+    ".agents/governance/integrations/platforms/platform-compatibility.md": [],
     ".agents/.rules/governance/intelligence/README.md": [],
-    ".agents/.rules/governance/intelligence/context/artifact-contract.md": [],
-    ".agents/.rules/governance/intelligence/context/artifact-standard.md": [],
-    ".agents/.rules/governance/intelligence/context/context-management.md": [],
-    ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md": [],
-    ".agents/.rules/governance/intelligence/context/system-rules.md": [],
-    ".agents/.rules/governance/intelligence/context/tooling-integration.md": [],
-    ".agents/.rules/governance/intelligence/learning/continuous-learning.md": [],
-    ".agents/.rules/governance/intelligence/learning/instincts-policy.md": [],
-    ".agents/.rules/governance/intelligence/learning/metrics-standard.md": [],
-    ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md": [],
-    ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md": [],
+    ".agents/governance/intelligence/context/artifact-contract.md": [],
+    ".agents/governance/intelligence/context/artifact-standard.md": [],
+    ".agents/governance/intelligence/context/context-management.md": [],
+    ".agents/governance/intelligence/context/subagent-delegation-policy.md": [],
+    ".agents/governance/intelligence/context/system-rules.md": [],
+    ".agents/governance/intelligence/context/tooling-integration.md": [],
+    ".agents/governance/intelligence/learning/continuous-learning.md": [],
+    ".agents/governance/intelligence/learning/instincts-policy.md": [],
+    ".agents/governance/intelligence/learning/metrics-standard.md": [],
+    ".agents/governance/intelligence/memory/memory-lifecycle.md": [],
+    ".agents/governance/intelligence/memory/universal-memory-standard.md": [],
     ".agents/.rules/governance/intelligence/memory/v3-intelligence-lifecycle.md": [],
     ".agents/.rules/governance/product/README.md": [],
-    ".agents/.rules/governance/product/standards/product-management-standard.md": [],
-    ".agents/.rules/governance/profiles/README.md": [],
+    ".agents/governance/product/standards/product-management-standard.md": [],
+    ".agents/governance/profiles/README.md": [],
     ".agents/.rules/governance/profiles/architecture/feature-first.md": [],
     ".agents/.rules/governance/profiles/architecture/layered.md": [],
     ".agents/.rules/governance/profiles/architecture/package-library.md": [],
@@ -1005,7 +1486,12 @@
     ".agents/.rules/governance/profiles/languages/css.md": [],
     ".agents/.rules/governance/profiles/languages/go.md": [],
     ".agents/.rules/governance/profiles/languages/javascript.md": [],
-    ".agents/.rules/governance/profiles/languages/nodejs.md": [],
+    ".agents/governance/profiles/languages/nodejs.md": [],
+    ".agents/.rules/governance/profiles/languages/php.d/clean-code.md": [],
+    ".agents/.rules/governance/profiles/languages/php.d/code-style.md": [],
+    ".agents/.rules/governance/profiles/languages/php.d/coding-standards.md": [],
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-attributes-di.md": [],
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-features.md": [],
     ".agents/.rules/governance/profiles/languages/php.md": [],
     ".agents/.rules/governance/profiles/languages/typescript.md": [],
     ".agents/.rules/governance/profiles/overlays/enterprise-regulated.md": [],
@@ -1014,6 +1500,13 @@
     ".agents/.rules/governance/profiles/overlays/strict-security.md": [],
     ".agents/.rules/governance/profiles/project-types/api-service.md": [],
     ".agents/.rules/governance/profiles/project-types/cli.md": [],
+    ".agents/.rules/governance/profiles/project-types/framework.d/architecture.md": [],
+    ".agents/.rules/governance/profiles/project-types/framework.d/code-review.md": [],
+    ".agents/.rules/governance/profiles/project-types/framework.d/design-components.md": [],
+    ".agents/.rules/governance/profiles/project-types/framework.d/performance.md": [],
+    ".agents/.rules/governance/profiles/project-types/framework.d/production-readiness.md": [],
+    ".agents/.rules/governance/profiles/project-types/framework.d/security.md": [],
+    ".agents/.rules/governance/profiles/project-types/framework.d/unit-test.md": [],
     ".agents/.rules/governance/profiles/project-types/framework.md": [],
     ".agents/.rules/governance/profiles/project-types/infrastructure.md": [],
     ".agents/.rules/governance/profiles/project-types/library.md": [],
@@ -1021,9 +1514,9 @@
     ".agents/.rules/governance/profiles/project-types/web-app.md": [],
     ".agents/.rules/governance/profiles/repository-kinds/README.md": [],
     ".agents/.rules/governance/profiles/repository-kinds/governance-source.md": [],
-    ".agents/.rules/governance/profiles/roles/engineering-reviewer.md": [],
-    ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md": [],
-    ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md": [],
+    ".agents/governance/profiles/roles/engineering-reviewer.md": [],
+    ".agents/governance/profiles/roles/legal-executive-reviewer.md": [],
+    ".agents/governance/profiles/roles/ux-ui-reviewer.md": [],
     ".agents/.rules/governance/security/README.md": [],
     ".agents/.rules/governance/security/authentication-and-session-security.md": [],
     ".agents/.rules/governance/security/ci-cd-and-supply-chain-security.md": [],
@@ -1032,15 +1525,17 @@
     ".agents/.rules/governance/security/secure-development-lifecycle.md": [],
     ".agents/.rules/governance/security/security-operating-model.md": [],
     ".agents/.rules/governance/security/threat-modeling-and-abuse-case-policy.md": [],
-    ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md": [],
+    ".agents/governance/security/tool-and-plugin-capability-isolation.md": [],
     ".agents/.rules/governance/security/vulnerability-and-incident-response.md": [],
     ".agents/.rules/governance/skills/README.md": [],
-    ".agents/.rules/governance/skills/contract/skill-contract.md": [],
+    ".agents/governance/skills/contract/skill-contract.md": [],
     ".agents/.rules/governance/standards/README.md": [],
     ".agents/governance/standards/coding/ai-coding-contract.md": [],
-    ".agents/.rules/governance/standards/coding/codex-usage-policy.md": [],
-    ".agents/.rules/governance/standards/coding/how-to-coding-standards.md": [],
-    ".agents/.rules/governance/standards/coding/naming-standard.md": [],
+    ".agents/governance/standards/coding/codex-usage-policy.md": [],
+    ".agents/governance/standards/coding/how-to-clean-code.md": [],
+    ".agents/governance/standards/coding/how-to-code-style.md": [],
+    ".agents/governance/standards/coding/how-to-coding-standards.md": [],
+    ".agents/governance/standards/coding/naming-standard.md": [],
     ".agents/governance/standards/documentation/evidence-model.md": [],
     ".agents/.rules/governance/standards/documentation/how-to-document-flow.md": [],
     ".agents/.rules/governance/standards/documentation/how-to-document.md": [],
@@ -1048,11 +1543,13 @@
     ".agents/.rules/governance/standards/governance/canonical-governance-map.md": [],
     ".agents/.rules/governance/standards/governance/capability-maturity-model.md": [],
     ".agents/.rules/governance/standards/governance/entropy-control-policy.md": [],
-    ".agents/.rules/governance/standards/governance/governance-authoring-standard.md": [],
+    ".agents/.rules/governance/standards/governance/finding-lifecycle.md": [],
+    ".agents/governance/standards/governance/governance-authoring-standard.md": [],
     ".agents/.rules/governance/standards/governance/governance-evolution-policy.md": [],
-    ".agents/.rules/governance/standards/review/how-to-code-review.md": [],
-    ".agents/.rules/governance/standards/review/how-to-strict-review.md": [],
-    ".agents/.rules/governance/standards/review/recursive-review-contract.md": [],
+    ".agents/governance/standards/review/how-to-code-review.md": [],
+    ".agents/governance/standards/review/how-to-strict-review.md": [],
+    ".agents/governance/standards/review/recursive-review-contract.md": [],
+    ".agents/governance/standards/testing/how-to-unit-test.md": [],
     "AGENTS.md": [],
     ".agents/AGENTS.md": []
   },
@@ -1067,25 +1564,25 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md": {
+    ".agents/governance/agents/orchestration/society-of-mind-pattern.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/agents/roles/agent-roles.md": {
+    ".agents/governance/agents/roles/agent-roles.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/agents/roles/agent-roles.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/architecture/ARCHITECTURE.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/architecture/README.md": {
+    ".agents/governance/architecture/README.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/architecture/README.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/architecture/adoption-model.md": {
       "won": true,
@@ -1103,6 +1600,16 @@
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
     ".agents/.rules/governance/architecture/execution-profiles.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/governance/architecture/how-to-architecture-extension.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/governance/architecture/how-to-architecture.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
@@ -1162,6 +1669,11 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
+    ".agents/governance/architecture/runtime-kernel.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
     ".agents/governance/architecture/survivability-analysis.md": {
       "won": true,
       "shadowed_path": null,
@@ -1171,6 +1683,11 @@
       "won": true,
       "shadowed_path": ".agents/.rules/governance/core/README.md",
       "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/.rules/governance/core/architecture-law.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
     ".agents/governance/core/bootstrap/agent-bootstrap.md": {
       "won": true,
@@ -1252,27 +1769,42 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md": {
+    ".agents/governance/delivery/workflows/workflow-pipelines.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/execution/README.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/approvals/approval-policy.md": {
+    ".agents/governance/execution/approvals/approval-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/approvals/approval-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/execution/execution-lifecycle.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/hooks/hooks-policy.md": {
+    ".agents/governance/execution/execution-substrate-architecture.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/policy/execution-policy.md": {
+    ".agents/governance/execution/hooks/hooks-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/hooks/hooks-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/execution/policy/execution-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/policy/execution-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/execution/replay-lifecycle.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
@@ -1282,12 +1814,202 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md": {
+    ".agents/governance/execution/routing/prompt-to-governance-flow.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/execution/sandbox/sandbox-boundary-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/.rules/governance/framework-dictionary/README.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md": {
+    ".agents/.rules/governance/framework-dictionary/infrastructure/daemon.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/pipeline.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/runtime.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/sandbox.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/scheduler.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/support.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/infrastructure/worker.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/adapter.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/bundler.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/compiler.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/loader.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/middleware.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/plugin.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/javascript/resolver.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/command.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/contract.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/controller.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/diagnostic.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/domain.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/dto.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/entity-manager.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event-listener.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event-subscriber.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/event.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/facade.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/guard.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/kernel.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/middleware.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/migration.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/normalizer.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/policy.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/query-builder.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/repository.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/seeder.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/serializer.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/service-provider.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/framework-dictionary/php/value-object.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
@@ -1297,75 +2019,75 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md": {
+    ".agents/governance/integrations/mcp/mcp-integration-policy.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/integrations/platforms/platform-compatibility.md": {
+    ".agents/governance/integrations/platforms/platform-compatibility.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/integrations/platforms/platform-compatibility.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/intelligence/README.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/intelligence/context/artifact-contract.md": {
+    ".agents/governance/intelligence/context/artifact-contract.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/artifact-contract.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/artifact-standard.md": {
+    ".agents/governance/intelligence/context/artifact-standard.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/artifact-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/context-management.md": {
+    ".agents/governance/intelligence/context/context-management.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/context-management.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md": {
+    ".agents/governance/intelligence/context/subagent-delegation-policy.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/system-rules.md": {
+    ".agents/governance/intelligence/context/system-rules.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/system-rules.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/context/tooling-integration.md": {
+    ".agents/governance/intelligence/context/tooling-integration.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/context/tooling-integration.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/learning/continuous-learning.md": {
+    ".agents/governance/intelligence/learning/continuous-learning.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/learning/continuous-learning.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/learning/instincts-policy.md": {
+    ".agents/governance/intelligence/learning/instincts-policy.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/learning/instincts-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/learning/metrics-standard.md": {
+    ".agents/governance/intelligence/learning/metrics-standard.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/learning/metrics-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md": {
+    ".agents/governance/intelligence/memory/memory-lifecycle.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md": {
+    ".agents/governance/intelligence/memory/universal-memory-standard.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/intelligence/memory/v3-intelligence-lifecycle.md": {
       "won": true,
@@ -1377,15 +2099,15 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/product/standards/product-management-standard.md": {
+    ".agents/governance/product/standards/product-management-standard.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/product/standards/product-management-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/profiles/README.md": {
+    ".agents/governance/profiles/README.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/profiles/README.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/profiles/architecture/feature-first.md": {
       "won": true,
@@ -1452,7 +2174,32 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/profiles/languages/nodejs.md": {
+    ".agents/governance/profiles/languages/nodejs.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/profiles/languages/nodejs.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/clean-code.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/code-style.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/coding-standards.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-attributes-di.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-features.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
@@ -1497,6 +2244,41 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
+    ".agents/.rules/governance/profiles/project-types/framework.d/architecture.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/code-review.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/design-components.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/performance.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/production-readiness.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/security.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/.rules/governance/profiles/project-types/framework.d/unit-test.md": {
+      "won": true,
+      "shadowed_path": null,
+      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
     ".agents/.rules/governance/profiles/project-types/framework.md": {
       "won": true,
       "shadowed_path": null,
@@ -1532,20 +2314,20 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/profiles/roles/engineering-reviewer.md": {
+    ".agents/governance/profiles/roles/engineering-reviewer.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/profiles/roles/engineering-reviewer.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md": {
+    ".agents/governance/profiles/roles/legal-executive-reviewer.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md": {
+    ".agents/governance/profiles/roles/ux-ui-reviewer.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/security/README.md": {
       "won": true,
@@ -1587,10 +2369,10 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md": {
+    ".agents/governance/security/tool-and-plugin-capability-isolation.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/security/vulnerability-and-incident-response.md": {
       "won": true,
@@ -1602,10 +2384,10 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/skills/contract/skill-contract.md": {
+    ".agents/governance/skills/contract/skill-contract.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/skills/contract/skill-contract.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/standards/README.md": {
       "won": true,
@@ -1617,20 +2399,30 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/coding/codex-usage-policy.md": {
+    ".agents/governance/standards/coding/codex-usage-policy.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/standards/coding/codex-usage-policy.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/standards/coding/how-to-clean-code.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/coding/how-to-coding-standards.md": {
+    ".agents/governance/standards/coding/how-to-code-style.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/coding/naming-standard.md": {
+    ".agents/governance/standards/coding/how-to-coding-standards.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/standards/coding/how-to-coding-standards.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/standards/coding/naming-standard.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/standards/coding/naming-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/governance/standards/documentation/evidence-model.md": {
       "won": true,
@@ -1667,52 +2459,101 @@
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/governance/governance-authoring-standard.md": {
+    ".agents/.rules/governance/standards/governance/finding-lifecycle.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+    },
+    ".agents/governance/standards/governance/governance-authoring-standard.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/standards/governance/governance-authoring-standard.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
     ".agents/.rules/governance/standards/governance/governance-evolution-policy.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     },
-    ".agents/.rules/governance/standards/review/how-to-code-review.md": {
+    ".agents/governance/standards/review/how-to-code-review.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/standards/review/how-to-code-review.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/standards/review/how-to-strict-review.md": {
+    ".agents/governance/standards/review/how-to-strict-review.md": {
       "won": true,
-      "shadowed_path": null,
-      "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
+      "shadowed_path": ".agents/.rules/governance/standards/review/how-to-strict-review.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
     },
-    ".agents/.rules/governance/standards/review/recursive-review-contract.md": {
+    ".agents/governance/standards/review/recursive-review-contract.md": {
+      "won": true,
+      "shadowed_path": ".agents/.rules/governance/standards/review/recursive-review-contract.md",
+      "reason": "Local override preempts frozen baseline rule under Priority Overlay Shadowing contract."
+    },
+    ".agents/governance/standards/testing/how-to-unit-test.md": {
       "won": true,
       "shadowed_path": null,
       "reason": "Canonical rule cleanly resolved (no local shadowing override detected)."
     }
   },
   "shadowed_rules": {
+    ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md": ".agents/governance/agents/orchestration/society-of-mind-pattern.md",
+    ".agents/.rules/governance/agents/roles/agent-roles.md": ".agents/governance/agents/roles/agent-roles.md",
+    ".agents/.rules/governance/architecture/README.md": ".agents/governance/architecture/README.md",
     ".agents/.rules/governance/core/README.md": ".agents/governance/core/README.md",
     ".agents/.rules/governance/core/bootstrap/agent-bootstrap.md": ".agents/governance/core/bootstrap/agent-bootstrap.md",
     ".agents/.rules/governance/core/bootstrap/canonical-bootstrap-lifecycle.md": ".agents/governance/core/bootstrap/canonical-bootstrap-lifecycle.md",
     ".agents/.rules/governance/core/flags/feature-flags.md": ".agents/governance/core/flags/feature-flags.md",
     ".agents/.rules/governance/core/quality/quality-gates.md": ".agents/governance/core/quality/quality-gates.md",
     ".agents/.rules/governance/core/resolution/profile-resolution-algorithm.md": ".agents/governance/core/resolution/profile-resolution-algorithm.md",
-    ".agents/.rules/governance/standards/documentation/evidence-model.md": ".agents/governance/standards/documentation/evidence-model.md"
+    ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md": ".agents/governance/delivery/workflows/workflow-pipelines.md",
+    ".agents/.rules/governance/execution/approvals/approval-policy.md": ".agents/governance/execution/approvals/approval-policy.md",
+    ".agents/.rules/governance/execution/hooks/hooks-policy.md": ".agents/governance/execution/hooks/hooks-policy.md",
+    ".agents/.rules/governance/execution/policy/execution-policy.md": ".agents/governance/execution/policy/execution-policy.md",
+    ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md": ".agents/governance/execution/routing/prompt-to-governance-flow.md",
+    ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md": ".agents/governance/execution/sandbox/sandbox-boundary-policy.md",
+    ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md": ".agents/governance/integrations/mcp/mcp-integration-policy.md",
+    ".agents/.rules/governance/integrations/platforms/platform-compatibility.md": ".agents/governance/integrations/platforms/platform-compatibility.md",
+    ".agents/.rules/governance/intelligence/context/artifact-contract.md": ".agents/governance/intelligence/context/artifact-contract.md",
+    ".agents/.rules/governance/intelligence/context/artifact-standard.md": ".agents/governance/intelligence/context/artifact-standard.md",
+    ".agents/.rules/governance/intelligence/context/context-management.md": ".agents/governance/intelligence/context/context-management.md",
+    ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md": ".agents/governance/intelligence/context/subagent-delegation-policy.md",
+    ".agents/.rules/governance/intelligence/context/system-rules.md": ".agents/governance/intelligence/context/system-rules.md",
+    ".agents/.rules/governance/intelligence/context/tooling-integration.md": ".agents/governance/intelligence/context/tooling-integration.md",
+    ".agents/.rules/governance/intelligence/learning/continuous-learning.md": ".agents/governance/intelligence/learning/continuous-learning.md",
+    ".agents/.rules/governance/intelligence/learning/instincts-policy.md": ".agents/governance/intelligence/learning/instincts-policy.md",
+    ".agents/.rules/governance/intelligence/learning/metrics-standard.md": ".agents/governance/intelligence/learning/metrics-standard.md",
+    ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md": ".agents/governance/intelligence/memory/memory-lifecycle.md",
+    ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md": ".agents/governance/intelligence/memory/universal-memory-standard.md",
+    ".agents/.rules/governance/product/standards/product-management-standard.md": ".agents/governance/product/standards/product-management-standard.md",
+    ".agents/.rules/governance/profiles/README.md": ".agents/governance/profiles/README.md",
+    ".agents/.rules/governance/profiles/languages/nodejs.md": ".agents/governance/profiles/languages/nodejs.md",
+    ".agents/.rules/governance/profiles/roles/engineering-reviewer.md": ".agents/governance/profiles/roles/engineering-reviewer.md",
+    ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md": ".agents/governance/profiles/roles/legal-executive-reviewer.md",
+    ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md": ".agents/governance/profiles/roles/ux-ui-reviewer.md",
+    ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md": ".agents/governance/security/tool-and-plugin-capability-isolation.md",
+    ".agents/.rules/governance/skills/contract/skill-contract.md": ".agents/governance/skills/contract/skill-contract.md",
+    ".agents/.rules/governance/standards/coding/codex-usage-policy.md": ".agents/governance/standards/coding/codex-usage-policy.md",
+    ".agents/.rules/governance/standards/coding/how-to-coding-standards.md": ".agents/governance/standards/coding/how-to-coding-standards.md",
+    ".agents/.rules/governance/standards/coding/naming-standard.md": ".agents/governance/standards/coding/naming-standard.md",
+    ".agents/.rules/governance/standards/documentation/evidence-model.md": ".agents/governance/standards/documentation/evidence-model.md",
+    ".agents/.rules/governance/standards/governance/governance-authoring-standard.md": ".agents/governance/standards/governance/governance-authoring-standard.md",
+    ".agents/.rules/governance/standards/review/how-to-code-review.md": ".agents/governance/standards/review/how-to-code-review.md",
+    ".agents/.rules/governance/standards/review/how-to-strict-review.md": ".agents/governance/standards/review/how-to-strict-review.md",
+    ".agents/.rules/governance/standards/review/recursive-review-contract.md": ".agents/governance/standards/review/recursive-review-contract.md"
   },
   "duplicate_rules": [],
   "dead_rules": [],
   "circular_loops": [],
   "unreferenced_rules": [
-    ".agents/.rules/governance/agents/orchestration/society-of-mind-pattern.md",
-    ".agents/.rules/governance/agents/roles/agent-roles.md",
+    ".agents/governance/agents/orchestration/society-of-mind-pattern.md",
+    ".agents/governance/agents/roles/agent-roles.md",
     ".agents/.rules/governance/architecture/ARCHITECTURE.md",
     ".agents/.rules/governance/architecture/adoption-model.md",
     ".agents/.rules/governance/architecture/architecture-standard.md",
     ".agents/.rules/governance/architecture/contract-linting.md",
     ".agents/.rules/governance/architecture/execution-profiles.md",
+    ".agents/governance/architecture/how-to-architecture-extension.md",
+    ".agents/governance/architecture/how-to-architecture.md",
     ".agents/.rules/governance/architecture/migration-governance.md",
     ".agents/.rules/governance/architecture/profiles/frameworks/express.md",
     ".agents/.rules/governance/architecture/profiles/frameworks/laravel.md",
@@ -1723,7 +2564,9 @@
     ".agents/.rules/governance/architecture/profiles/languages/php.md",
     ".agents/.rules/governance/architecture/profiles/languages/typescript.md",
     ".agents/.rules/governance/architecture/runtime-hardening.md",
+    ".agents/governance/architecture/runtime-kernel.md",
     ".agents/governance/architecture/survivability-analysis.md",
+    ".agents/.rules/governance/core/architecture-law.md",
     ".agents/governance/core/bootstrap/agent-bootstrap.md",
     ".agents/governance/core/bootstrap/canonical-bootstrap-lifecycle.md",
     ".agents/governance/core/flags/feature-flags.md",
@@ -1738,27 +2581,67 @@
     ".agents/.rules/governance/delivery/operations/staging-smoke-checklist.md",
     ".agents/.rules/governance/delivery/release/advanced-deployment-policy.md",
     ".agents/.rules/governance/delivery/release/release-and-rollback-policy.md",
-    ".agents/.rules/governance/delivery/workflows/workflow-pipelines.md",
-    ".agents/.rules/governance/execution/approvals/approval-policy.md",
-    ".agents/.rules/governance/execution/hooks/hooks-policy.md",
-    ".agents/.rules/governance/execution/policy/execution-policy.md",
-    ".agents/.rules/governance/execution/routing/prompt-to-governance-flow.md",
-    ".agents/.rules/governance/execution/sandbox/sandbox-boundary-policy.md",
-    ".agents/.rules/governance/integrations/mcp/mcp-integration-policy.md",
-    ".agents/.rules/governance/integrations/platforms/platform-compatibility.md",
-    ".agents/.rules/governance/intelligence/context/artifact-contract.md",
-    ".agents/.rules/governance/intelligence/context/artifact-standard.md",
-    ".agents/.rules/governance/intelligence/context/context-management.md",
-    ".agents/.rules/governance/intelligence/context/subagent-delegation-policy.md",
-    ".agents/.rules/governance/intelligence/context/system-rules.md",
-    ".agents/.rules/governance/intelligence/context/tooling-integration.md",
-    ".agents/.rules/governance/intelligence/learning/continuous-learning.md",
-    ".agents/.rules/governance/intelligence/learning/instincts-policy.md",
-    ".agents/.rules/governance/intelligence/learning/metrics-standard.md",
-    ".agents/.rules/governance/intelligence/memory/memory-lifecycle.md",
-    ".agents/.rules/governance/intelligence/memory/universal-memory-standard.md",
+    ".agents/governance/delivery/workflows/workflow-pipelines.md",
+    ".agents/governance/execution/approvals/approval-policy.md",
+    ".agents/governance/execution/execution-lifecycle.md",
+    ".agents/governance/execution/execution-substrate-architecture.md",
+    ".agents/governance/execution/hooks/hooks-policy.md",
+    ".agents/governance/execution/policy/execution-policy.md",
+    ".agents/governance/execution/replay-lifecycle.md",
+    ".agents/governance/execution/routing/prompt-to-governance-flow.md",
+    ".agents/governance/execution/sandbox/sandbox-boundary-policy.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/daemon.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/pipeline.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/runtime.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/sandbox.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/scheduler.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/support.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/worker.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/adapter.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/bundler.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/compiler.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/loader.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/middleware.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/plugin.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/resolver.md",
+    ".agents/.rules/governance/framework-dictionary/php/command.md",
+    ".agents/.rules/governance/framework-dictionary/php/contract.md",
+    ".agents/.rules/governance/framework-dictionary/php/controller.md",
+    ".agents/.rules/governance/framework-dictionary/php/diagnostic.md",
+    ".agents/.rules/governance/framework-dictionary/php/domain.md",
+    ".agents/.rules/governance/framework-dictionary/php/dto.md",
+    ".agents/.rules/governance/framework-dictionary/php/entity-manager.md",
+    ".agents/.rules/governance/framework-dictionary/php/event-listener.md",
+    ".agents/.rules/governance/framework-dictionary/php/event-subscriber.md",
+    ".agents/.rules/governance/framework-dictionary/php/event.md",
+    ".agents/.rules/governance/framework-dictionary/php/facade.md",
+    ".agents/.rules/governance/framework-dictionary/php/guard.md",
+    ".agents/.rules/governance/framework-dictionary/php/kernel.md",
+    ".agents/.rules/governance/framework-dictionary/php/middleware.md",
+    ".agents/.rules/governance/framework-dictionary/php/migration.md",
+    ".agents/.rules/governance/framework-dictionary/php/normalizer.md",
+    ".agents/.rules/governance/framework-dictionary/php/policy.md",
+    ".agents/.rules/governance/framework-dictionary/php/query-builder.md",
+    ".agents/.rules/governance/framework-dictionary/php/repository.md",
+    ".agents/.rules/governance/framework-dictionary/php/seeder.md",
+    ".agents/.rules/governance/framework-dictionary/php/serializer.md",
+    ".agents/.rules/governance/framework-dictionary/php/service-provider.md",
+    ".agents/.rules/governance/framework-dictionary/php/value-object.md",
+    ".agents/governance/integrations/mcp/mcp-integration-policy.md",
+    ".agents/governance/integrations/platforms/platform-compatibility.md",
+    ".agents/governance/intelligence/context/artifact-contract.md",
+    ".agents/governance/intelligence/context/artifact-standard.md",
+    ".agents/governance/intelligence/context/context-management.md",
+    ".agents/governance/intelligence/context/subagent-delegation-policy.md",
+    ".agents/governance/intelligence/context/system-rules.md",
+    ".agents/governance/intelligence/context/tooling-integration.md",
+    ".agents/governance/intelligence/learning/continuous-learning.md",
+    ".agents/governance/intelligence/learning/instincts-policy.md",
+    ".agents/governance/intelligence/learning/metrics-standard.md",
+    ".agents/governance/intelligence/memory/memory-lifecycle.md",
+    ".agents/governance/intelligence/memory/universal-memory-standard.md",
     ".agents/.rules/governance/intelligence/memory/v3-intelligence-lifecycle.md",
-    ".agents/.rules/governance/product/standards/product-management-standard.md",
+    ".agents/governance/product/standards/product-management-standard.md",
     ".agents/.rules/governance/profiles/architecture/feature-first.md",
     ".agents/.rules/governance/profiles/architecture/layered.md",
     ".agents/.rules/governance/profiles/architecture/package-library.md",
@@ -1772,7 +2655,12 @@
     ".agents/.rules/governance/profiles/languages/css.md",
     ".agents/.rules/governance/profiles/languages/go.md",
     ".agents/.rules/governance/profiles/languages/javascript.md",
-    ".agents/.rules/governance/profiles/languages/nodejs.md",
+    ".agents/governance/profiles/languages/nodejs.md",
+    ".agents/.rules/governance/profiles/languages/php.d/clean-code.md",
+    ".agents/.rules/governance/profiles/languages/php.d/code-style.md",
+    ".agents/.rules/governance/profiles/languages/php.d/coding-standards.md",
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-attributes-di.md",
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-features.md",
     ".agents/.rules/governance/profiles/languages/php.md",
     ".agents/.rules/governance/profiles/languages/typescript.md",
     ".agents/.rules/governance/profiles/overlays/enterprise-regulated.md",
@@ -1781,15 +2669,22 @@
     ".agents/.rules/governance/profiles/overlays/strict-security.md",
     ".agents/.rules/governance/profiles/project-types/api-service.md",
     ".agents/.rules/governance/profiles/project-types/cli.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/architecture.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/code-review.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/design-components.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/performance.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/production-readiness.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/security.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/unit-test.md",
     ".agents/.rules/governance/profiles/project-types/framework.md",
     ".agents/.rules/governance/profiles/project-types/infrastructure.md",
     ".agents/.rules/governance/profiles/project-types/library.md",
     ".agents/.rules/governance/profiles/project-types/monorepo.md",
     ".agents/.rules/governance/profiles/project-types/web-app.md",
     ".agents/.rules/governance/profiles/repository-kinds/governance-source.md",
-    ".agents/.rules/governance/profiles/roles/engineering-reviewer.md",
-    ".agents/.rules/governance/profiles/roles/legal-executive-reviewer.md",
-    ".agents/.rules/governance/profiles/roles/ux-ui-reviewer.md",
+    ".agents/governance/profiles/roles/engineering-reviewer.md",
+    ".agents/governance/profiles/roles/legal-executive-reviewer.md",
+    ".agents/governance/profiles/roles/ux-ui-reviewer.md",
     ".agents/.rules/governance/security/authentication-and-session-security.md",
     ".agents/.rules/governance/security/ci-cd-and-supply-chain-security.md",
     ".agents/.rules/governance/security/owasp-web-and-api-baseline.md",
@@ -1797,24 +2692,201 @@
     ".agents/.rules/governance/security/secure-development-lifecycle.md",
     ".agents/.rules/governance/security/security-operating-model.md",
     ".agents/.rules/governance/security/threat-modeling-and-abuse-case-policy.md",
-    ".agents/.rules/governance/security/tool-and-plugin-capability-isolation.md",
+    ".agents/governance/security/tool-and-plugin-capability-isolation.md",
     ".agents/.rules/governance/security/vulnerability-and-incident-response.md",
-    ".agents/.rules/governance/skills/contract/skill-contract.md",
+    ".agents/governance/skills/contract/skill-contract.md",
     ".agents/governance/standards/coding/ai-coding-contract.md",
-    ".agents/.rules/governance/standards/coding/codex-usage-policy.md",
-    ".agents/.rules/governance/standards/coding/how-to-coding-standards.md",
-    ".agents/.rules/governance/standards/coding/naming-standard.md",
+    ".agents/governance/standards/coding/codex-usage-policy.md",
+    ".agents/governance/standards/coding/how-to-clean-code.md",
+    ".agents/governance/standards/coding/how-to-code-style.md",
+    ".agents/governance/standards/coding/how-to-coding-standards.md",
+    ".agents/governance/standards/coding/naming-standard.md",
     ".agents/governance/standards/documentation/evidence-model.md",
     ".agents/.rules/governance/standards/documentation/how-to-document-flow.md",
     ".agents/.rules/governance/standards/documentation/how-to-document.md",
     ".agents/.rules/governance/standards/governance/canonical-governance-map.md",
     ".agents/.rules/governance/standards/governance/capability-maturity-model.md",
     ".agents/.rules/governance/standards/governance/entropy-control-policy.md",
-    ".agents/.rules/governance/standards/governance/governance-authoring-standard.md",
+    ".agents/.rules/governance/standards/governance/finding-lifecycle.md",
+    ".agents/governance/standards/governance/governance-authoring-standard.md",
     ".agents/.rules/governance/standards/governance/governance-evolution-policy.md",
-    ".agents/.rules/governance/standards/review/how-to-code-review.md",
-    ".agents/.rules/governance/standards/review/how-to-strict-review.md",
-    ".agents/.rules/governance/standards/review/recursive-review-contract.md"
+    ".agents/governance/standards/review/how-to-code-review.md",
+    ".agents/governance/standards/review/how-to-strict-review.md",
+    ".agents/governance/standards/review/recursive-review-contract.md",
+    ".agents/governance/standards/testing/how-to-unit-test.md"
   ],
-  "graph_sha": "99b041676605fdcda8abf505fc64a75473dd862f6e8fdc459f520a6af79878c8"
+  "excluded_from_unreferenced": [
+    ".agents/.rules/governance/framework-dictionary/infrastructure/daemon.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/pipeline.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/runtime.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/sandbox.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/scheduler.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/support.md",
+    ".agents/.rules/governance/framework-dictionary/infrastructure/worker.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/adapter.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/bundler.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/compiler.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/loader.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/middleware.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/plugin.md",
+    ".agents/.rules/governance/framework-dictionary/javascript/resolver.md",
+    ".agents/.rules/governance/framework-dictionary/php/command.md",
+    ".agents/.rules/governance/framework-dictionary/php/contract.md",
+    ".agents/.rules/governance/framework-dictionary/php/controller.md",
+    ".agents/.rules/governance/framework-dictionary/php/diagnostic.md",
+    ".agents/.rules/governance/framework-dictionary/php/domain.md",
+    ".agents/.rules/governance/framework-dictionary/php/dto.md",
+    ".agents/.rules/governance/framework-dictionary/php/entity-manager.md",
+    ".agents/.rules/governance/framework-dictionary/php/event-listener.md",
+    ".agents/.rules/governance/framework-dictionary/php/event-subscriber.md",
+    ".agents/.rules/governance/framework-dictionary/php/event.md",
+    ".agents/.rules/governance/framework-dictionary/php/facade.md",
+    ".agents/.rules/governance/framework-dictionary/php/guard.md",
+    ".agents/.rules/governance/framework-dictionary/php/kernel.md",
+    ".agents/.rules/governance/framework-dictionary/php/middleware.md",
+    ".agents/.rules/governance/framework-dictionary/php/migration.md",
+    ".agents/.rules/governance/framework-dictionary/php/normalizer.md",
+    ".agents/.rules/governance/framework-dictionary/php/policy.md",
+    ".agents/.rules/governance/framework-dictionary/php/query-builder.md",
+    ".agents/.rules/governance/framework-dictionary/php/repository.md",
+    ".agents/.rules/governance/framework-dictionary/php/seeder.md",
+    ".agents/.rules/governance/framework-dictionary/php/serializer.md",
+    ".agents/.rules/governance/framework-dictionary/php/service-provider.md",
+    ".agents/.rules/governance/framework-dictionary/php/value-object.md",
+    ".agents/.rules/governance/profiles/frameworks/express.md",
+    ".agents/.rules/governance/profiles/frameworks/laravel.md",
+    ".agents/.rules/governance/profiles/frameworks/nextjs.md",
+    ".agents/.rules/governance/profiles/frameworks/react.md",
+    ".agents/.rules/governance/profiles/frameworks/v-web-components.md",
+    ".agents/.rules/governance/profiles/languages/css.md",
+    ".agents/.rules/governance/profiles/languages/go.md",
+    ".agents/.rules/governance/profiles/languages/javascript.md",
+    ".agents/governance/profiles/languages/nodejs.md",
+    ".agents/.rules/governance/profiles/languages/php.d/clean-code.md",
+    ".agents/.rules/governance/profiles/languages/php.d/code-style.md",
+    ".agents/.rules/governance/profiles/languages/php.d/coding-standards.md",
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-attributes-di.md",
+    ".agents/.rules/governance/profiles/languages/php.d/modern-php-features.md",
+    ".agents/.rules/governance/profiles/languages/php.md",
+    ".agents/.rules/governance/profiles/languages/typescript.md",
+    ".agents/.rules/governance/profiles/overlays/enterprise-regulated.md",
+    ".agents/.rules/governance/profiles/overlays/experimental.md",
+    ".agents/.rules/governance/profiles/overlays/high-performance.md",
+    ".agents/.rules/governance/profiles/overlays/strict-security.md",
+    ".agents/.rules/governance/profiles/project-types/api-service.md",
+    ".agents/.rules/governance/profiles/project-types/cli.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/architecture.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/code-review.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/design-components.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/performance.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/production-readiness.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/security.md",
+    ".agents/.rules/governance/profiles/project-types/framework.d/unit-test.md",
+    ".agents/.rules/governance/profiles/project-types/framework.md",
+    ".agents/.rules/governance/profiles/project-types/infrastructure.md",
+    ".agents/.rules/governance/profiles/project-types/library.md",
+    ".agents/.rules/governance/profiles/project-types/monorepo.md",
+    ".agents/.rules/governance/profiles/project-types/web-app.md",
+    ".agents/.rules/governance/profiles/repository-kinds/governance-source.md",
+    ".agents/governance/profiles/roles/engineering-reviewer.md",
+    ".agents/governance/profiles/roles/legal-executive-reviewer.md",
+    ".agents/governance/profiles/roles/ux-ui-reviewer.md"
+  ],
+  "unreferenced_effective": [
+    ".agents/governance/agents/orchestration/society-of-mind-pattern.md",
+    ".agents/governance/agents/roles/agent-roles.md",
+    ".agents/.rules/governance/architecture/ARCHITECTURE.md",
+    ".agents/.rules/governance/architecture/adoption-model.md",
+    ".agents/.rules/governance/architecture/architecture-standard.md",
+    ".agents/.rules/governance/architecture/contract-linting.md",
+    ".agents/.rules/governance/architecture/execution-profiles.md",
+    ".agents/governance/architecture/how-to-architecture-extension.md",
+    ".agents/governance/architecture/how-to-architecture.md",
+    ".agents/.rules/governance/architecture/migration-governance.md",
+    ".agents/.rules/governance/architecture/profiles/frameworks/express.md",
+    ".agents/.rules/governance/architecture/profiles/frameworks/laravel.md",
+    ".agents/.rules/governance/architecture/profiles/frameworks/nextjs.md",
+    ".agents/.rules/governance/architecture/profiles/frameworks/react.md",
+    ".agents/.rules/governance/architecture/profiles/frameworks/v-web-components.md",
+    ".agents/.rules/governance/architecture/profiles/languages/javascript.md",
+    ".agents/.rules/governance/architecture/profiles/languages/php.md",
+    ".agents/.rules/governance/architecture/profiles/languages/typescript.md",
+    ".agents/.rules/governance/architecture/runtime-hardening.md",
+    ".agents/governance/architecture/runtime-kernel.md",
+    ".agents/governance/architecture/survivability-analysis.md",
+    ".agents/.rules/governance/core/architecture-law.md",
+    ".agents/governance/core/bootstrap/agent-bootstrap.md",
+    ".agents/governance/core/bootstrap/canonical-bootstrap-lifecycle.md",
+    ".agents/governance/core/flags/feature-flags.md",
+    ".agents/governance/core/quality/quality-gates.md",
+    ".agents/governance/core/resolution/profile-resolution-algorithm.md",
+    ".agents/.rules/governance/delivery/operations/backup-and-restore-runbook.md",
+    ".agents/.rules/governance/delivery/operations/enterprise-operational-lifecycle.md",
+    ".agents/.rules/governance/delivery/operations/management-model.md",
+    ".agents/.rules/governance/delivery/operations/observability-and-error-envelope.md",
+    ".agents/.rules/governance/delivery/operations/runtime-handoff-contract.md",
+    ".agents/.rules/governance/delivery/operations/security-launch-checklist.md",
+    ".agents/.rules/governance/delivery/operations/staging-smoke-checklist.md",
+    ".agents/.rules/governance/delivery/release/advanced-deployment-policy.md",
+    ".agents/.rules/governance/delivery/release/release-and-rollback-policy.md",
+    ".agents/governance/delivery/workflows/workflow-pipelines.md",
+    ".agents/governance/execution/approvals/approval-policy.md",
+    ".agents/governance/execution/execution-lifecycle.md",
+    ".agents/governance/execution/execution-substrate-architecture.md",
+    ".agents/governance/execution/hooks/hooks-policy.md",
+    ".agents/governance/execution/policy/execution-policy.md",
+    ".agents/governance/execution/replay-lifecycle.md",
+    ".agents/governance/execution/routing/prompt-to-governance-flow.md",
+    ".agents/governance/execution/sandbox/sandbox-boundary-policy.md",
+    ".agents/governance/integrations/mcp/mcp-integration-policy.md",
+    ".agents/governance/integrations/platforms/platform-compatibility.md",
+    ".agents/governance/intelligence/context/artifact-contract.md",
+    ".agents/governance/intelligence/context/artifact-standard.md",
+    ".agents/governance/intelligence/context/context-management.md",
+    ".agents/governance/intelligence/context/subagent-delegation-policy.md",
+    ".agents/governance/intelligence/context/system-rules.md",
+    ".agents/governance/intelligence/context/tooling-integration.md",
+    ".agents/governance/intelligence/learning/continuous-learning.md",
+    ".agents/governance/intelligence/learning/instincts-policy.md",
+    ".agents/governance/intelligence/learning/metrics-standard.md",
+    ".agents/governance/intelligence/memory/memory-lifecycle.md",
+    ".agents/governance/intelligence/memory/universal-memory-standard.md",
+    ".agents/.rules/governance/intelligence/memory/v3-intelligence-lifecycle.md",
+    ".agents/governance/product/standards/product-management-standard.md",
+    ".agents/.rules/governance/profiles/architecture/feature-first.md",
+    ".agents/.rules/governance/profiles/architecture/layered.md",
+    ".agents/.rules/governance/profiles/architecture/package-library.md",
+    ".agents/.rules/governance/profiles/architecture/vertical-slice.md",
+    ".agents/governance/profiles/integrations/mcp-example.md",
+    ".agents/.rules/governance/security/authentication-and-session-security.md",
+    ".agents/.rules/governance/security/ci-cd-and-supply-chain-security.md",
+    ".agents/.rules/governance/security/owasp-web-and-api-baseline.md",
+    ".agents/.rules/governance/security/secrets-and-key-management.md",
+    ".agents/.rules/governance/security/secure-development-lifecycle.md",
+    ".agents/.rules/governance/security/security-operating-model.md",
+    ".agents/.rules/governance/security/threat-modeling-and-abuse-case-policy.md",
+    ".agents/governance/security/tool-and-plugin-capability-isolation.md",
+    ".agents/.rules/governance/security/vulnerability-and-incident-response.md",
+    ".agents/governance/skills/contract/skill-contract.md",
+    ".agents/governance/standards/coding/ai-coding-contract.md",
+    ".agents/governance/standards/coding/codex-usage-policy.md",
+    ".agents/governance/standards/coding/how-to-clean-code.md",
+    ".agents/governance/standards/coding/how-to-code-style.md",
+    ".agents/governance/standards/coding/how-to-coding-standards.md",
+    ".agents/governance/standards/coding/naming-standard.md",
+    ".agents/governance/standards/documentation/evidence-model.md",
+    ".agents/.rules/governance/standards/documentation/how-to-document-flow.md",
+    ".agents/.rules/governance/standards/documentation/how-to-document.md",
+    ".agents/.rules/governance/standards/governance/canonical-governance-map.md",
+    ".agents/.rules/governance/standards/governance/capability-maturity-model.md",
+    ".agents/.rules/governance/standards/governance/entropy-control-policy.md",
+    ".agents/.rules/governance/standards/governance/finding-lifecycle.md",
+    ".agents/governance/standards/governance/governance-authoring-standard.md",
+    ".agents/.rules/governance/standards/governance/governance-evolution-policy.md",
+    ".agents/governance/standards/review/how-to-code-review.md",
+    ".agents/governance/standards/review/how-to-strict-review.md",
+    ".agents/governance/standards/review/recursive-review-contract.md",
+    ".agents/governance/standards/testing/how-to-unit-test.md"
+  ],
+  "graph_sha": "5c6ae6bac431fbdece1f560a2b6bd53eb53bd1283a9c36fe27950dc21a65abd8"
 }

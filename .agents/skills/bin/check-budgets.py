@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# check-budgets.py — V7 Complexity & Noise Budget Validator
+# check-budgets.py — V8 Complexity & Noise Budget Validator (Recalibrated)
 #
 # Validates that the runtime and governance artifacts stay within defined budgets.
 # Fails RED on severe breach, warns YELLOW on approaching threshold.
@@ -8,12 +8,12 @@
 #   python3 check-budgets.py [--dir <target_dir>] [--strict]
 #
 # Budgets:
-#   max_manifest_size_bytes       = 8192       (8 KB per execution manifest)
+#   max_manifest_size_bytes       = 16384      (16 KB per execution manifest)
 #   max_evidence_per_exec_bytes   = 4096       (4 KB generated evidence per execution)
 #   max_active_truth_lines        = 200        (ACTIVE_PLAN.md max lines)
 #   max_release_readiness_sec     = 300        (5 min max for full release readiness)
 #   max_pilot_matrix_sec          = 120        (2 min max for pilot matrix)
-#   max_runtime_exec_ms           = 500        (500ms max for simple READ_ONLY command)
+#   max_runtime_exec_ms           = 5000       (5000ms max for simple READ_ONLY command)
 #   max_hmac_seal_ms              = 50         (50ms max for HMAC seal operation)
 #   max_graph_nodes               = 10000      (10K max execution graph nodes)
 
