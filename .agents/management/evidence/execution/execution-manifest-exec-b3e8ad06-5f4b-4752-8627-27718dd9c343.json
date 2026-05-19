@@ -1,7 +1,7 @@
 {
-  "execution_id": "exec-19394277-ea0f-414c-b662-579f1f120cf8",
-  "delegation_id": "deleg-e088222e-5304-419a-a05e-f41b759fae84",
-  "nonce": "1d9434a5-3eda-464d-85b1-2471de915bd5",
+  "execution_id": "exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
+  "delegation_id": "deleg-99b36a77-2ae4-477c-9b4f-04275d9a6283",
+  "nonce": "72e3d788-2689-4158-abdb-07f5a67fff6f",
   "task": "release-readiness-runtime",
   "trust_tier": "READ_ONLY",
   "domain_scope": "validation",
@@ -9,27 +9,27 @@
   "lifecycle_history": [
     {
       "state": "CREATED",
-      "timestamp": 1779143326.2631004
+      "timestamp": 1779157062.823723
     },
     {
       "state": "PLANNED",
-      "timestamp": 1779143326.263694
+      "timestamp": 1779157062.8243265
     },
     {
       "state": "EXECUTING",
-      "timestamp": 1779143326.4260476
+      "timestamp": 1779157062.9893916
     },
     {
       "state": "VALIDATING",
-      "timestamp": 1779143326.4304125
+      "timestamp": 1779157062.993707
     },
     {
       "state": "REPLAYABLE",
-      "timestamp": 1779143326.924485
+      "timestamp": 1779157063.4829278
     }
   ],
   "capability_token": {
-    "token_id": "token-exec-19394277-ea0f-414c-b662-579f1f120cf8",
+    "token_id": "token-exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
     "lease_duration_sec": 600,
     "max_memory_mb": 512,
     "allowed_tools": [
@@ -42,30 +42,30 @@
       "validation"
     ],
     "trust_tier": "READ_ONLY",
-    "issued_at": 1779143326.2635887,
-    "signature": "693f416df9205030601fbaeb01cd8592e15ba32b339e87801ece55afafbede40"
+    "issued_at": 1779157062.8242085,
+    "signature": "70ebd36a0c8c821d2aceafdae143ae757fac2a9797ffa2731e6781c738b25615"
   },
   "authority_lineage": {
     "initiator": "Operator",
     "parent_token_id": "operator-root",
-    "capability_signature": "693f416df9205030601fbaeb01cd8592e15ba32b339e87801ece55afafbede40"
+    "capability_signature": "70ebd36a0c8c821d2aceafdae143ae757fac2a9797ffa2731e6781c738b25615"
   },
   "environment_snapshot": {
     "os": "linux",
     "python_version": "3.13.7",
-    "frozen_timestamp": 1779143326.9245281,
+    "frozen_timestamp": 1779157063.4829717,
     "env_vars_sanitized": true
   },
   "context_package": {
     "domain_rules_loaded": [],
     "dependency_checksums": {
-      "file_count": 3924,
-      "aggregate_hash": "b8b5927043c7e50a31141ac87b79448907266c7c37c44076512754c92be0cc29"
+      "file_count": 3931,
+      "aggregate_hash": "593272c536cc92a8bca414dc055b03277314c94859cbe5568dfbf85d0a0c51c6"
     }
   },
   "mutation_journal": {
-    "journal_id": "journal-exec-19394277-ea0f-414c-b662-579f1f120cf8",
-    "execution_id": "exec-19394277-ea0f-414c-b662-579f1f120cf8",
+    "journal_id": "journal-exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
+    "execution_id": "exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
     "mutations": {
       "created": [],
       "modified": [],
@@ -76,18 +76,18 @@
     "rollback_executed": false
   },
   "replay_contract": {
-    "contract_id": "replay-exec-19394277-ea0f-414c-b662-579f1f120cf8",
-    "execution_id": "exec-19394277-ea0f-414c-b662-579f1f120cf8",
-    "nonce": "1d9434a5-3eda-464d-85b1-2471de915bd5",
+    "contract_id": "replay-exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
+    "execution_id": "exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
+    "nonce": "72e3d788-2689-4158-abdb-07f5a67fff6f",
     "payload_command": "echo runtime-verified",
     "expected_exit_code": 0,
     "expected_mutation_count": 0,
     "original_checksum": "4c460a97ef5cbd445a3736d3c288d1cd2df2749736d40d803683d42c0abf572f"
   },
   "telemetry": {
-    "total_duration_ms": 661.3855361938477,
-    "command_execution_duration_ms": 3.89862060546875,
-    "governance_resolution_overhead_ms": 657.4869155883789,
+    "total_duration_ms": 659.2061519622803,
+    "command_execution_duration_ms": 3.870248794555664,
+    "governance_resolution_overhead_ms": 655.3359031677246,
     "context_expansion_budget_bytes": 106,
     "memory_usage_mb": 12.5,
     "lease_expired_during_execution": false,
@@ -96,8 +96,8 @@
     "danger_class": "SAFE",
     "danger_reason": "Command appears safe (read-only, no dangerous patterns)"
   },
-  "hmac_seal": "6a758315461feccf2fff46b1f9d9a910fb3ffcde4d3024378b12f9b4b90e7991",
-  "key_id": "efde8a481324",
-  "sealed_at": 1779143326.9246154,
+  "hmac_seal": "2dd224c3e278c5a977d509d8ec01233d346bffed4855235b5aee5cfcbbcd3a84",
+  "key_id": "3c9a85d41295",
+  "sealed_at": 1779157063.4830608,
   "seal_algorithm": "HMAC-SHA256"
 }

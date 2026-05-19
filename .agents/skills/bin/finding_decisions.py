@@ -36,13 +36,9 @@ VALID_DECISIONS = [
     "COMPOSITION_ROOT_ALLOWED",
     "SCAFFOLD_DEFERRED",
     "TOOLING_BUG",
-    # Legacy AvaX scanner formats
-    "INFO_ALLOWED",
-    "YELLOW_ACCEPTED",
-    "YELLOW_DEFERRED",
 ]
 
-VALID_DECISION_SEVERITIES = ["RED", "YELLOW", "INFO", "GREEN", "critical", "high", "medium", "low", "info"]
+VALID_DECISION_SEVERITIES = ["RED", "YELLOW", "INFO", "GREEN"]
 VALID_STATUSES = ["active", "expired", "revoked", "superseded"]
 VALID_ORIGINAL_SEVERITIES = ["critical", "high", "medium", "low", "info", "BLOCKER", "HIGH", "MEDIUM", "LOW", "INFO"]
 
@@ -122,12 +118,12 @@ def validate_decision_schema(decision: dict, schema: dict | None) -> list[str]:
         if not re.match(r"^FD-[0-9]{8}-[0-9]{3}$", decision["id"]):
             errors.append(f"Invalid id format: {decision['id']} (expected FD-YYYYMMDD-NNN)")
 
-    # Check fingerprint format (SHA-256 or tool-specific like avax:path:line:token)
+    # Check fingerprint format — SHA-256 hex (64 chars) only
     if "findingFingerprint" in decision:
         import re
         fp = decision["findingFingerprint"]
-        if not re.match(r"^[a-f0-9]{64}$", fp) and not fp.startswith("avax:") and ":" not in fp:
-            errors.append(f"Invalid findingFingerprint: {fp[:40]}... (must be SHA-256 hex or tool-specific format)")
+        if not re.match(r"^[a-f0-9]{64}$", fp):
+            errors.append(f"Invalid findingFingerprint: {fp[:40]}... (must be SHA-256 hex, 64 lowercase hex chars)")
 
     # Check date-time fields (allow non-date expiry like trigger conditions)
     for field in ("createdAt", "updatedAt"):

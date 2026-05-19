@@ -2,18 +2,13 @@
   "orphans": [
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-594af864-abdd-431e-aa5e-5ca389b719d9",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-594af864-abdd-431e-aa5e-5ca389b719d9.json"
+      "execution_id": "exec-c75441f2-cb41-48b9-95b8-8620d62e0198",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-c75441f2-cb41-48b9-95b8-8620d62e0198.json"
     },
     {
       "type": "manifest_not_in_chain",
       "execution_id": "chaos-target-12fc04fa",
       "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-chaos-target-12fc04fa.json.pre-chaos"
-    },
-    {
-      "type": "manifest_not_in_chain",
-      "execution_id": "exec-bac786eb-6444-4c66-82cc-3c961a74cf97",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-bac786eb-6444-4c66-82cc-3c961a74cf97.json"
     },
     {
       "type": "manifest_not_in_chain",
@@ -27,18 +22,8 @@
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-e18866ef-7af4-4dad-8bf5-5a3a5329e44c",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-e18866ef-7af4-4dad-8bf5-5a3a5329e44c.json"
-    },
-    {
-      "type": "manifest_not_in_chain",
-      "execution_id": "exec-169561f2-e9c1-4857-9b57-a934ec97fbe7",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-169561f2-e9c1-4857-9b57-a934ec97fbe7.json"
-    },
-    {
-      "type": "manifest_not_in_chain",
-      "execution_id": "exec-c8a98686-40d7-4a7b-8e1a-29bd75a237ad",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-c8a98686-40d7-4a7b-8e1a-29bd75a237ad.json"
+      "execution_id": "exec-577ecfe3-97aa-4459-a994-2b69370fff29",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-577ecfe3-97aa-4459-a994-2b69370fff29.json"
     },
     {
       "type": "manifest_not_in_chain",
@@ -47,8 +32,8 @@
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-13124e44-9ef9-45b8-9d4f-af8f9af8f0e4",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-13124e44-9ef9-45b8-9d4f-af8f9af8f0e4.json"
+      "execution_id": "exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-b3e8ad06-5f4b-4752-8627-27718dd9c343.json"
     },
     {
       "type": "manifest_not_in_chain",
@@ -57,43 +42,28 @@
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-a82c9797-dd1b-4e12-a751-82212caaea5a",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-a82c9797-dd1b-4e12-a751-82212caaea5a.json"
-    },
-    {
-      "type": "manifest_not_in_chain",
-      "execution_id": "exec-2bbecc49-44f1-467e-a042-f153186cb6c1",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-2bbecc49-44f1-467e-a042-f153186cb6c1.json"
-    },
-    {
-      "type": "manifest_not_in_chain",
-      "execution_id": "exec-7be4760b-30a5-447a-92ce-22f491a07917",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-7be4760b-30a5-447a-92ce-22f491a07917.json"
-    },
-    {
-      "type": "manifest_not_in_chain",
       "execution_id": "chaos-target-b18d263b",
       "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-chaos-target-b18d263b.json.pre-chaos"
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-335e225d-d6bf-45be-8605-90bb40a3c35f",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-335e225d-d6bf-45be-8605-90bb40a3c35f.json"
+      "execution_id": "exec-d8ae7a50-1b74-4363-8b3b-165a59518a6a",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-d8ae7a50-1b74-4363-8b3b-165a59518a6a.json"
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-d7085a75-3994-4bbb-9cac-52c26761c677",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-d7085a75-3994-4bbb-9cac-52c26761c677.json"
+      "execution_id": "exec-6c488e3a-70c2-4b24-823a-8e193e0e0e77",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-6c488e3a-70c2-4b24-823a-8e193e0e0e77.json"
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-5c48e8b3-7c5d-414d-b937-ef4c87e87bfb",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-5c48e8b3-7c5d-414d-b937-ef4c87e87bfb.json"
+      "execution_id": "exec-332a1bfd-8f7c-42d5-ba5a-70b527354984",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-332a1bfd-8f7c-42d5-ba5a-70b527354984.json"
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-19394277-ea0f-414c-b662-579f1f120cf8",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-19394277-ea0f-414c-b662-579f1f120cf8.json"
+      "execution_id": "exec-aeb0c654-0c3b-4741-aded-e6f556cccd56",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-aeb0c654-0c3b-4741-aded-e6f556cccd56.json"
     },
     {
       "type": "manifest_not_in_chain",
@@ -102,18 +72,13 @@
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-14712f93-ad70-4cb1-b2a5-49c99fe3d765",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-14712f93-ad70-4cb1-b2a5-49c99fe3d765.json"
+      "execution_id": "exec-396f6cde-7471-46dc-9825-624952b90f42",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-396f6cde-7471-46dc-9825-624952b90f42.json"
     },
     {
       "type": "manifest_not_in_chain",
-      "execution_id": "exec-087b990e-7aa6-458a-a550-ba007b28ee38",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-087b990e-7aa6-458a-a550-ba007b28ee38.json"
-    },
-    {
-      "type": "manifest_not_in_chain",
-      "execution_id": "exec-c3f98a52-9bf5-48ca-83e8-a22b32001e76",
-      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-c3f98a52-9bf5-48ca-83e8-a22b32001e76.json"
+      "execution_id": "exec-36f3770a-86a7-4ffb-b7c9-ef3509746010",
+      "file": "/home/shomsy/projects/agent-harness/.agents/management/evidence/execution/execution-manifest-exec-36f3770a-86a7-4ffb-b7c9-ef3509746010.json"
     },
     {
       "type": "approval_without_execution",
@@ -313,6 +278,22 @@
     },
     {
       "type": "approval_without_execution",
+      "execution_id": "exec-c8a98686-40d7-4a7b-8e1a-29bd75a237ad"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-14712f93-ad70-4cb1-b2a5-49c99fe3d765"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-d7085a75-3994-4bbb-9cac-52c26761c677"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-bac786eb-6444-4c66-82cc-3c961a74cf97"
+    },
+    {
+      "type": "approval_without_execution",
       "execution_id": "exec-8b1cd904-8e63-4647-8faa-512c4d86713c"
     },
     {
@@ -325,11 +306,35 @@
     },
     {
       "type": "approval_without_execution",
+      "execution_id": "exec-594af864-abdd-431e-aa5e-5ca389b719d9"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-a82c9797-dd1b-4e12-a751-82212caaea5a"
+    },
+    {
+      "type": "approval_without_execution",
       "execution_id": "exec-4c6d6e44-df91-4527-9500-1296c43c8076"
     },
     {
       "type": "approval_without_execution",
+      "execution_id": "exec-e18866ef-7af4-4dad-8bf5-5a3a5329e44c"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-c3f98a52-9bf5-48ca-83e8-a22b32001e76"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-19394277-ea0f-414c-b662-579f1f120cf8"
+    },
+    {
+      "type": "approval_without_execution",
       "execution_id": "exec-73b60f8f-06d3-43f3-87a5-cbc64ee0975b"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-169561f2-e9c1-4857-9b57-a934ec97fbe7"
     },
     {
       "type": "approval_without_execution",
@@ -357,7 +362,15 @@
     },
     {
       "type": "approval_without_execution",
+      "execution_id": "exec-7be4760b-30a5-447a-92ce-22f491a07917"
+    },
+    {
+      "type": "approval_without_execution",
       "execution_id": "exec-20f8b7ef-58cf-43ba-8f3f-b95526b99af9"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-335e225d-d6bf-45be-8605-90bb40a3c35f"
     },
     {
       "type": "approval_without_execution",
@@ -373,8 +386,48 @@
     },
     {
       "type": "approval_without_execution",
+      "execution_id": "exec-13124e44-9ef9-45b8-9d4f-af8f9af8f0e4"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-087b990e-7aa6-458a-a550-ba007b28ee38"
+    },
+    {
+      "type": "approval_without_execution",
       "execution_id": "exec-577607e6-f373-4b42-a5c4-c1df05ebd919"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-2bbecc49-44f1-467e-a042-f153186cb6c1"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-5c48e8b3-7c5d-414d-b937-ef4c87e87bfb"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-e61f82fd-70a4-4053-b209-bc7163d4c5a8"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-b645cb84-0f64-4d35-b8cf-49cfcc20f0b8"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-4c315472-a0c8-4683-a713-cc6a2146f6cf"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-2399336b-be3a-4dd6-b4e9-6b96efd9046c"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-e1d1efe5-98aa-436f-933a-29bed0ef0058"
+    },
+    {
+      "type": "approval_without_execution",
+      "execution_id": "exec-fe505508-0016-4899-915a-edae097c7f42"
     }
   ],
-  "count": 88
+  "count": 103
 }

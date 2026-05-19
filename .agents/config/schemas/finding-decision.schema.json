@@ -21,8 +21,10 @@
     },
     "findingFingerprint": {
       "type": "string",
-      "minLength": 1,
-      "description": "Stable fingerprint: SHA-256 hex or tool-specific format (e.g., avax:path:line:token)"
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "Stable fingerprint: SHA-256 hex (64 lowercase hex characters)"
     },
     "file": {
       "type": "string",
@@ -51,16 +53,13 @@
         "FALSE_POSITIVE",
         "COMPOSITION_ROOT_ALLOWED",
         "SCAFFOLD_DEFERRED",
-        "TOOLING_BUG",
-        "INFO_ALLOWED",
-        "YELLOW_ACCEPTED",
-        "YELLOW_DEFERRED"
+        "TOOLING_BUG"
       ],
       "description": "Resolution decision type"
     },
     "decisionSeverity": {
       "type": "string",
-      "enum": ["RED", "YELLOW", "INFO", "GREEN", "critical", "high", "medium", "low", "info"],
+      "enum": ["RED", "YELLOW", "INFO", "GREEN"],
       "description": "Severity after decision is applied"
     },
     "classification": {

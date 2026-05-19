@@ -276,6 +276,146 @@ else
 fi
 
 # ============================================================
+# Test 6b: Strict SHA-256 fingerprint enforcement
+# ============================================================
+echo ""
+echo "--- Test 6b: Strict SHA-256 Fingerprint Enforcement ---"
+
+setup_test_registry
+
+# Manually inject a decision with a non-SHA-256 fingerprint (avax: style)
+python3 -c "
+import json
+with open('$TEST_TMP/.agents/management/evidence/indexes/finding-decisions.json') as f:
+    data = json.load(f)
+data['decisions'].append({
+    'id': 'FD-20260519-998',
+    'tool': 'test',
+    'findingFingerprint': 'avax:framework/System/PublicSurface/Avax.php:128:new-BuildApplicationState',
+    'decision': 'FIXED',
+    'decisionSeverity': 'YELLOW',
+    'classification': 'test',
+    'reason': 'non-sha fingerprint should fail',
+    'createdAt': '2026-05-19T00:00:00Z',
+    'updatedAt': '2026-05-19T00:00:00Z',
+    'status': 'active'
+})
+with open('$TEST_TMP/.agents/management/evidence/indexes/finding-decisions.json', 'w') as f:
+    json.dump(data, f)
+"
+
+FP_BAD_OUTPUT=$(python3 "$TOOL" --dir "$TEST_TMP" validate 2>&1) || FP_BAD_RC=$?
+FP_BAD_RC=${FP_BAD_RC:-0}
+
+if [ "$FP_BAD_RC" -eq 2 ] && echo "$FP_BAD_OUTPUT" | grep -qi "Invalid findingFingerprint"; then
+    pass_test "Non-SHA-256 fingerprint (avax: style) rejected (exit 2)"
+else
+    fail_test "Non-SHA-256 fingerprint (avax: style) rejected (exit 2)" "exit code: $FP_BAD_RC, output: $FP_BAD_OUTPUT"
+fi
+
+# Also test with a short/random non-SHA fingerprint
+setup_test_registry
+
+python3 -c "
+import json
+with open('$TEST_TMP/.agents/management/evidence/indexes/finding-decisions.json') as f:
+    data = json.load(f)
+data['decisions'].append({
+    'id': 'FD-20260519-997',
+    'tool': 'test',
+    'findingFingerprint': 'fake-fp-12345',
+    'decision': 'FIXED',
+    'decisionSeverity': 'YELLOW',
+    'classification': 'test',
+    'reason': 'short fingerprint should fail',
+    'createdAt': '2026-05-19T00:00:00Z',
+    'updatedAt': '2026-05-19T00:00:00Z',
+    'status': 'active'
+})
+with open('$TEST_TMP/.agents/management/evidence/indexes/finding-decisions.json', 'w') as f:
+    json.dump(data, f)
+"
+
+FP_SHORT_OUTPUT=$(python3 "$TOOL" --dir "$TEST_TMP" validate 2>&1) || FP_SHORT_RC=$?
+FP_SHORT_RC=${FP_SHORT_RC:-0}
+
+if [ "$FP_SHORT_RC" -eq 2 ] && echo "$FP_SHORT_OUTPUT" | grep -qi "Invalid findingFingerprint"; then
+    pass_test "Short non-SHA-256 fingerprint rejected (exit 2)"
+else
+    fail_test "Short non-SHA-256 fingerprint rejected (exit 2)" "exit code: $FP_SHORT_RC, output: $FP_SHORT_OUTPUT"
+fi
+
+# ============================================================
+# Test 6c: Strict decisionSeverity enforcement
+# ============================================================
+echo ""
+echo "--- Test 6c: Strict decisionSeverity Enforcement ---"
+
+setup_test_registry
+
+# Manually inject a decision with legacy severity "critical"
+python3 -c "
+import json
+with open('$TEST_TMP/.agents/management/evidence/indexes/finding-decisions.json') as f:
+    data = json.load(f)
+data['decisions'].append({
+    'id': 'FD-20260519-996',
+    'tool': 'test',
+    'findingFingerprint': 'b' * 64,
+    'decision': 'DEFERRED',
+    'decisionSeverity': 'critical',
+    'classification': 'test',
+    'reason': 'legacy severity should fail',
+    'createdAt': '2026-05-19T00:00:00Z',
+    'updatedAt': '2026-05-19T00:00:00Z',
+    'status': 'active'
+})
+with open('$TEST_TMP/.agents/management/evidence/indexes/finding-decisions.json', 'w') as f:
+    json.dump(data, f)
+"
+
+SEV_BAD_OUTPUT=$(python3 "$TOOL" --dir "$TEST_TMP" validate 2>&1) || SEV_BAD_RC=$?
+SEV_BAD_RC=${SEV_BAD_RC:-0}
+
+if [ "$SEV_BAD_RC" -eq 2 ] && echo "$SEV_BAD_OUTPUT" | grep -qi "Invalid decisionSeverity"; then
+    pass_test "Legacy severity 'critical' rejected (exit 2)"
+else
+    fail_test "Legacy severity 'critical' rejected (exit 2)" "exit code: $SEV_BAD_RC, output: $SEV_BAD_OUTPUT"
+fi
+
+# Also test with "high"
+setup_test_registry
+
+python3 -c "
+import json
+with open('$TEST_TMP/.agents/management/evidence/indexes/finding-decisions.json') as f:
+    data = json.load(f)
+data['decisions'].append({
+    'id': 'FD-20260519-995',
+    'tool': 'test',
+    'findingFingerprint': 'c' * 64,
+    'decision': 'DEFERRED',
+    'decisionSeverity': 'high',
+    'classification': 'test',
+    'reason': 'legacy severity high should fail',
+    'createdAt': '2026-05-19T00:00:00Z',
+    'updatedAt': '2026-05-19T00:00:00Z',
+    'status': 'active'
+})
+with open('$TEST_TMP/.agents/management/evidence/indexes/finding-decisions.json', 'w') as f:
+    json.dump(data, f)
+"
+
+SEV_HIGH_OUTPUT=$(python3 "$TOOL" --dir "$TEST_TMP" validate 2>&1) || SEV_HIGH_RC=$?
+SEV_HIGH_RC=${SEV_HIGH_RC:-0}
+
+if [ "$SEV_HIGH_RC" -eq 2 ] && echo "$SEV_HIGH_OUTPUT" | grep -qi "Invalid decisionSeverity"; then
+    pass_test "Legacy severity 'high' rejected (exit 2)"
+else
+    fail_test "Legacy severity 'high' rejected (exit 2)" "exit code: $SEV_HIGH_RC, output: $SEV_HIGH_OUTPUT"
+fi
+
+# ============================================================
 # Test 7: Scanner contract compliance
 # ============================================================
 echo ""

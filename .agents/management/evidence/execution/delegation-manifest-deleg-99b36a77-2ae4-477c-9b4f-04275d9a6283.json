@@ -1,9 +1,9 @@
 {
-  "delegation_id": "deleg-e088222e-5304-419a-a05e-f41b759fae84",
-  "execution_id": "exec-19394277-ea0f-414c-b662-579f1f120cf8",
-  "nonce": "1d9434a5-3eda-464d-85b1-2471de915bd5",
+  "delegation_id": "deleg-99b36a77-2ae4-477c-9b4f-04275d9a6283",
+  "execution_id": "exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
+  "nonce": "72e3d788-2689-4158-abdb-07f5a67fff6f",
   "token": {
-    "token_id": "token-exec-19394277-ea0f-414c-b662-579f1f120cf8",
+    "token_id": "token-exec-b3e8ad06-5f4b-4752-8627-27718dd9c343",
     "lease_duration_sec": 600,
     "max_memory_mb": 512,
     "allowed_tools": [
@@ -16,8 +16,8 @@
       "validation"
     ],
     "trust_tier": "READ_ONLY",
-    "issued_at": 1779143326.2635887,
-    "signature": "693f416df9205030601fbaeb01cd8592e15ba32b339e87801ece55afafbede40"
+    "issued_at": 1779157062.8242085,
+    "signature": "70ebd36a0c8c821d2aceafdae143ae757fac2a9797ffa2731e6781c738b25615"
   },
   "parent_token_id": "operator-root",
   "narrowing_valid": true,
