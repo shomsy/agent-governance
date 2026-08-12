@@ -1,11 +1,11 @@
 import os
 
 profiles_to_polish = [
-    ("/home/shomsy/projects/agent-harness/.agents/governance/profiles/languages/php.md", "PHP"),
-    ("/home/shomsy/projects/agent-harness/.agents/governance/profiles/languages/go.md", "Go"),
-    ("/home/shomsy/projects/agent-harness/.agents/governance/profiles/languages/nodejs.md", "NodeJS"),
-    ("/home/shomsy/projects/agent-harness/.agents/governance/profiles/languages/javascript.md", "JavaScript"),
-    ("/home/shomsy/projects/agent-harness/.agents/governance/profiles/languages/typescript.md", "TypeScript")
+    ("/home/shomsy/projects/H-SYSTEMS/agent-harness/.agents/governance/profiles/languages/php.md", "PHP"),
+    ("/home/shomsy/projects/H-SYSTEMS/agent-harness/.agents/governance/profiles/languages/go.md", "Go"),
+    ("/home/shomsy/projects/H-SYSTEMS/agent-harness/.agents/governance/profiles/languages/nodejs.md", "NodeJS"),
+    ("/home/shomsy/projects/H-SYSTEMS/agent-harness/.agents/governance/profiles/languages/javascript.md", "JavaScript"),
+    ("/home/shomsy/projects/H-SYSTEMS/agent-harness/.agents/governance/profiles/languages/typescript.md", "TypeScript")
 ]
 
 for filepath, name in profiles_to_polish:

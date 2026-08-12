@@ -29,7 +29,7 @@ If you decide to delegate "Refactoring `Navbar.tsx`":
 - **Budget**: "5k tokens"
 
 ```bash
-/home/shomsy/projects/agent-harness/.agents/hooks/subagent-dispatch.sh \\
+/home/shomsy/projects/H-SYSTEMS/agent-harness/.agents/hooks/subagent-dispatch.sh \\
   --task "Refactor Navbar.tsx" \\
   --files "src/components/Navbar.tsx" \\
   --budget "5k"

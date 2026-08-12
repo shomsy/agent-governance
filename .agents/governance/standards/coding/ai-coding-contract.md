@@ -16,7 +16,7 @@ To enforce extreme semantic honesty, visual clarity, and direct execution pathwa
 - **WHY it is bad**: These generic nouns serve as "dumping grounds." They dilute component boundaries, conceal implicit dependencies, and lead to class bloat where state and logic are decoupled.
 - **Better Naming & Shape**: Use specific domain actions or cohesive capability nouns.
   - Instead of `SessionManager`, use `SessionRegistry` (tracks active sessions) or `SessionAuthenticator` (validates them).
-- **Good Local Example**: [install-os.sh](file:///home/shomsy/projects/agent-harness/install-os.sh) contains flat, functional steps rather than being wrapped in an `InstallationServiceManager` class.
+- **Good Local Example**: [install-os.sh](file:///home/shomsy/projects/H-SYSTEMS/agent-harness/install-os.sh) contains flat, functional steps rather than being wrapped in an `InstallationServiceManager` class.
 
 ### B. Fake Value Objects
 - **WHY it is bad**: Wrapping basic data structures or primitive values (like a string or integer) in a heavy, custom class with zero real behavior or state validation. This introduces unnecessary instantiation cost and syntax noise (e.g. `user.getName().getValue()`).
@@ -36,7 +36,7 @@ To enforce extreme semantic honesty, visual clarity, and direct execution pathwa
 ### E. Accidental DSL Cleverness
 - **WHY it is bad**: Developing customized, fluent builders or private domain-specific languages (DSLs) when standard native language syntax (e.g. simple if-else, maps, loops) is shorter and universally understood. This creates a high learning curve for new developers.
 - **Better Naming & Shape**: Use standard native loops and structures.
-- **Good Local Example**: [tests/adoption-proof.sh](file:///home/shomsy/projects/agent-harness/tests/adoption-proof.sh) uses standard bash testing blocks instead of importing an elaborate proprietary assertion DSL.
+- **Good Local Example**: [tests/adoption-proof.sh](file:///home/shomsy/projects/H-SYSTEMS/agent-harness/tests/adoption-proof.sh) uses standard bash testing blocks instead of importing an elaborate proprietary assertion DSL.
 
 ### F. Semantic Drift Naming
 - **WHY it is bad**: Naming a class or function something generic that drifts away from its true runtime behavior. For example, a function named `getUser()` that secretly executes a write-to-disk or starts an external subprocess.
@@ -52,7 +52,7 @@ To enforce extreme semantic honesty, visual clarity, and direct execution pathwa
 ### H. Hollow Architecture Layers
 - **WHY it is bad**: Building layered structures (e.g. Controller -> Service -> Repository -> Entity) for simple operations where a single direct database query or function call is perfectly sufficient. This represents dogmatic architecture compliance over practical simplicity.
 - **Better Naming & Shape**: Design thin, direct pathways. If a component merely reads from a file, let the controller read the file directly rather than passing it through four empty layers.
-- **Good Local Example**: [migrate-governance.sh](file:///home/shomsy/projects/agent-harness/migrate-governance.sh) directly reads and modifies legacy rule paths without introducing a complex migration adapter layer.
+- **Good Local Example**: [migrate-governance.sh](file:///home/shomsy/projects/H-SYSTEMS/agent-harness/migrate-governance.sh) directly reads and modifies legacy rule paths without introducing a complex migration adapter layer.
 
 ### I. Public Surfaces Containing Real Runtime Logic
 - **WHY it is bad**: Exposing internal mutable variables, implementation details, or helper methods on the public interface of a module, allowing external consumers to modify the internal state unsafely.
@@ -62,7 +62,7 @@ To enforce extreme semantic honesty, visual clarity, and direct execution pathwa
 ### J. Abstraction Inflation
 - **WHY it is bad**: Defining abstract classes or interfaces for capabilities that have only **one** real concrete implementation in the entire project. This adds visual noise and double edits (editing both the interface and the class) for no polymorphic benefit.
 - **Better Naming & Shape**: Write a concrete class first. Only introduce an interface when a second, distinct concrete implementation is actively created and integrated.
-- **Good Local Example**: The [verify-governance.sh](file:///home/shomsy/projects/agent-harness/verify-governance.sh) runtime is a concrete, single-implementation shell script with zero abstraction wrappers.
+- **Good Local Example**: The [verify-governance.sh](file:///home/shomsy/projects/H-SYSTEMS/agent-harness/verify-governance.sh) runtime is a concrete, single-implementation shell script with zero abstraction wrappers.
 
 ---
 

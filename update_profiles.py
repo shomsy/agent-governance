@@ -41,7 +41,7 @@ profile_dirs = {
     "overlays": ["strict-security", "high-performance", "experimental", "enterprise-regulated"]
 }
 
-base_dir = "/home/shomsy/projects/agent-harness/.agents/governance/profiles"
+base_dir = "/home/shomsy/projects/H-SYSTEMS/agent-harness/.agents/governance/profiles"
 
 for ptype, profiles in profile_dirs.items():
     d = os.path.join(base_dir, ptype)

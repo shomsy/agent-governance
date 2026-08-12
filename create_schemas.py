@@ -1,7 +1,7 @@
 import os
 import json
 
-schemas_dir = "/home/shomsy/projects/agent-harness/.agents/config/schemas"
+schemas_dir = "/home/shomsy/projects/H-SYSTEMS/agent-harness/.agents/config/schemas"
 os.makedirs(schemas_dir, exist_ok=True)
 
 schemas = [
