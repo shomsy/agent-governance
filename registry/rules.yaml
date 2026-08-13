@@ -1,0 +1,155 @@
+schemaVersion: 1
+rules:
+  - id: RB-00-USE
+    scope: universal
+    stage: 00-foundation
+    path: rulebook/00-foundation/how-to-use-the-rulebook.md
+    status: active
+  - id: RB-00-PROJECT-RULEBOOK
+    scope: universal
+    stage: 00-foundation
+    path: rulebook/00-foundation/how-to-write-project-rulebook.md
+    status: active
+  - id: RB-00-PRODUCT-PLATFORM-GOVERNANCE
+    scope: universal
+    stage: 00-foundation
+    path: rulebook/00-foundation/how-to-govern-a-product-platform.md
+    status: active
+  - id: RB-10-PRODUCT-LANGUAGE
+    scope: universal
+    stage: 10-what-we-want
+    path: rulebook/10-what-we-want/how-to-define-product-language.md
+    status: active
+  - id: RB-20-DOCUMENT
+    scope: universal
+    stage: 20-see-the-system
+    path: rulebook/20-see-the-system/how-to-document.md
+    status: active
+  - id: RB-20-DOCUMENT-FLOW
+    scope: universal
+    stage: 20-see-the-system
+    path: rulebook/20-see-the-system/how-to-document-flow.md
+    status: active
+  - id: RB-20-DOCUMENT-COMMAND-FLOW
+    scope: universal
+    stage: 20-see-the-system
+    path: rulebook/20-see-the-system/how-to-document-command-flow.md
+    status: active
+  - id: RB-30-DESIGN-ARCHITECTURE
+    scope: universal
+    stage: 30-make-a-plan
+    path: rulebook/30-make-a-plan/how-to-design-architecture.md
+    status: active
+  - id: RB-30-PUBLIC-API-BOUNDARY
+    scope: universal
+    stage: 30-make-a-plan
+    path: rulebook/30-make-a-plan/how-to-design-public-api-boundary.md
+    status: active
+  - id: RB-30-DESIGN-PATTERNS
+    scope: universal
+    stage: 30-make-a-plan
+    path: rulebook/30-make-a-plan/how-to-choose-design-patterns.md
+    status: active
+  - id: RB-40-APPLY-CODE-STYLE
+    scope: universal
+    stage: 40-code-by-the-rules
+    path: rulebook/40-code-by-the-rules/how-to-apply-code-style.md
+    status: active
+  - id: RB-40-SAFE-MUTATING-COMMANDS
+    scope: universal
+    stage: 40-code-by-the-rules
+    path: rulebook/40-code-by-the-rules/how-to-build-safe-mutating-commands.md
+    status: active
+  - id: RB-40-FOLLOW-CODING-STANDARDS
+    scope: universal
+    stage: 40-code-by-the-rules
+    path: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+    status: active
+  - id: RB-40-WRITE-CLEAN-CODE
+    scope: universal
+    stage: 40-code-by-the-rules
+    path: rulebook/40-code-by-the-rules/how-to-write-clean-code.md
+    status: active
+  - id: RB-50-CAPABILITY-COMPLETION
+    scope: universal
+    stage: 50-prove-it-works
+    path: rulebook/50-prove-it-works/how-to-complete-a-capability.md
+    status: active
+  - id: RB-50-DOGFOOD-PRODUCT
+    scope: universal
+    stage: 50-prove-it-works
+    path: rulebook/50-prove-it-works/how-to-dogfood-a-product.md
+    status: active
+  - id: RB-50-UNIT-TEST
+    scope: universal
+    stage: 50-prove-it-works
+    path: rulebook/50-prove-it-works/how-to-unit-test.md
+    status: active
+  - id: RB-60-CODE-REVIEW
+    scope: universal
+    stage: 60-review-the-code
+    path: rulebook/60-review-the-code/how-to-code-review.md
+    status: active
+  - id: RB-60-STRICT-REVIEW
+    scope: universal
+    stage: 60-review-the-code
+    path: rulebook/60-review-the-code/how-to-strict-review.md
+    status: active
+  - id: RB-80-PERFORMANCE
+    scope: universal
+    stage: 80-improve-the-code
+    path: rulebook/80-improve-the-code/how-to-improve-performance.md
+    status: active
+  - id: RB-90-SECURE-BOUNDARIES
+    scope: universal
+    stage: 90-secure-the-code
+    path: rulebook/90-secure-the-code/how-to-secure-system-boundaries.md
+    status: active
+  - id: PROFILE-GO-40-SCREAMING-STRUCTURE
+    scope: profile
+    profile: LANGUAGE-GO
+    stage: 40-code-by-the-rules
+    path: profiles/languages/go/rulebook/40-code-by-the-rules/how-to-use-screaming-go-structure.md
+    status: active
+  - id: PROFILE-PHP-40-APPLICATION-CONTAINER
+    scope: profile
+    profile: LANGUAGE-PHP
+    stage: 40-code-by-the-rules
+    path: profiles/languages/php/rulebook/40-code-by-the-rules/how-to-write-php-application-container-code.md
+    status: active
+  - id: PROJECT-POLYMOLY-50-TEST
+    scope: project
+    project: polymoly
+    stage: 50-prove-it-works
+    path: projects/polymoly/overrides/rulebook/50-prove-it-works/how-to-test-polymoly.md
+    status: active
+  - id: PROJECT-POLYMOLY-60-GOVERNANCE-REVIEW
+    scope: project
+    project: polymoly
+    stage: 60-review-the-code
+    path: projects/polymoly/overrides/rulebook/60-review-the-code/how-to-review-polymoly.md
+    status: active
+  - id: PROJECT-AVAX-00-WORK-CONTRACT
+    scope: project
+    project: avax
+    stage: 00-foundation
+    path: projects/avax/overrides/rulebook/00-foundation/how-to-write-avax.md
+    status: active
+  - id: PROJECT-AVAX-20-DOCUMENT-CONTAINER
+    scope: project
+    project: avax
+    stage: 20-see-the-system
+    path: projects/avax/overrides/rulebook/20-see-the-system/how-to-document-avax-container.md
+    status: active
+  - id: PROJECT-AVAX-40-ROUTER-ARCHITECTURE
+    scope: project
+    project: avax
+    stage: 40-code-by-the-rules
+    path: projects/avax/overrides/rulebook/40-code-by-the-rules/how-to-enforce-router-architecture.md
+    status: active
+  - id: PROJECT-AVAX-60-CONTAINER-REVIEW
+    scope: project
+    project: avax
+    stage: 60-review-the-code
+    path: projects/avax/overrides/rulebook/60-review-the-code/how-to-review-avax-container.md
+    status: active

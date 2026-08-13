@@ -1,0 +1,30 @@
+schemaVersion: 1
+sourceProject: polymoly
+sourceRoot: /home/shomsy/projects/polymoly
+inspectedRule:
+  path: system/docs/development/governance/how-to-document.md
+  version: 3.1.0
+  localStatus: normative-enforced
+promotedReusableConcepts:
+  - visual-learning-first
+  - user-to-system-flow
+  - atomic-documentation-unit
+  - diagram-taxonomy
+  - deterministic-story
+  - simple-technical-runtime-explanation
+  - technically-honest-analogy
+  - failure-and-debug-entrypoints
+  - vocabulary-contract
+  - learning-by-doing-self-check
+retainedAsPolymolySpecific:
+  - English-only requirement
+  - PolyMoly command and artifact paths
+  - exact CI failure-code binding
+  - mandatory red, green, and orange diagram colors
+  - universal 400-plus-word minimum per ADU
+  - exact 14-heading requirement for every operational-ready document
+promotionTargets:
+  - shared-rules/documentation/architecture-documentation-standard.md
+  - shared-rules/documentation/mermaid-standard.md
+  - shared-rules/documentation/learning-by-doing-standard.md
+  - profiles/purposes/learning.md

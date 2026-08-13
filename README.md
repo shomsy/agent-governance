@@ -1,220 +1,85 @@
-# Agent Harness
+# Deprecated: Agent Harness / Rulebook Migration Prototype
 
-> [!IMPORTANT]
-> This repository is a **Portable AI SDLC Operating System**. The core governance lives entirely inside the [`.agents/`](.agents/) folder. Copying this folder into any project instantly installs the governance, evidence model, management lifecycle, and profile system required for high-performance AI collaboration.
+> **This repository is deprecated.** The canonical project is now `/home/shomsy/projects/rulebook-system`. See [`DEPRECATED.md`](DEPRECATED.md). Preserve this repository as read-only migration history.
 
-## What This Is
+## Historical README
 
-The Agent Harness is a project-agnostic, language-agnostic operating system for
-AI-assisted software development. It defines universal process and governance
-that any project can adopt, regardless of language, framework, or architecture.
+# Rulebook System
 
-**The parent harness defines:**
+Rulebook System is a reusable, project-agnostic source of engineering procedures, shared constraints, contextual profiles, project overrides, and machine-verifiable rule indexes.
 
-- Rule precedence and resolution
-- Execution lifecycle (explore vs execute modes)
-- Validation lifecycle and quality gates
-- Recursive governance review
-- Evidence model (human dashboard + machine evidence)
-- Management model (operational truth, backlog, decisions, risks)
-- Risk and debt handling
-- Commit and release discipline
-- Profile selection and resolution
-- Bootstrap contract for AI agents
+Its main purpose is to make software work understandable and repeatable. It can govern production work, but it also supports learning-by-doing: the rules can require diagrams, plain explanations, runtime stories, failure paths, and self-checks while a system is being built.
 
-**The parent harness does NOT define:**
+> The repository identity is now **Rulebook System**. The current checkout directory is temporarily still `/home/shomsy/projects/agent-harness`; the physical directory rename is a separate atomic Git-preserving operator action.
 
-- Language-specific tooling (lives in optional language profiles)
-- Framework-specific patterns (lives in optional framework profiles)
-- Project-specific business rules (lives in local AGENTS.md overlays)
-- Runtime-specific assumptions (lives in project-type profiles)
+## Core Model
 
----
-
-## Architecture
-
-### Three Layers
-
-```
-┌─────────────────────────────────┐
-│  LOCAL PROJECT LAYER            │  ← AGENTS.md + .agents/ overrides
-│  Project-specific rules         │
-├─────────────────────────────────┤
-│  PROFILE LAYER                  │  ← Optional overlays
-│  Languages · Frameworks ·      │
-│  Project types · Repo kinds    │
-├─────────────────────────────────┤
-│  PARENT / CORE GOVERNANCE      │  ← Universal rules
-│  Quality gates · Bootstrap ·   │
-│  Execution · Review · Evidence │
-└─────────────────────────────────┘
+```text
+rulebook/       how a specific SDLC stage is performed
+shared-rules/   constraints that apply across stages
+profiles/       specialization by purpose, stack, architecture, or work mode
+projects/       project adoption manifests and local deviations
+registry/       machine-readable map of lifecycle, rules, profiles, and projects
+schemas/        validation contracts
+docs/           examples and explanations; never hidden canonical truth
+.agents/        compatibility and installed-project projection during migration
 ```
 
-### Rule Precedence (in adopting projects)
+## Canonical SDLC
 
-1. Local `AGENTS.md` (project-specific overrides)
-2. `.agents/.rules/AGENTS.md` (global shared rules)
-3. Core governance (quality gates, bootstrap, resolution)
-4. Selected profiles (languages, frameworks, project-types)
-5. Architecture, security, execution, standards
-6. Management state and evidence
+Folder numbers define execution order, not importance. Increments of ten leave room for future stages.
 
-### Key Surfaces
-
-| Surface | Location | Purpose |
-|:---|:---|:---|
-| **Master Contract** | `.agents/AGENTS.md` | Universal rules |
-| **Bootstrap** | `.agents/governance/core/bootstrap/` | Agent startup sequence |
-| **Resolution** | `.agents/governance/core/resolution/` | Profile and stack resolution |
-| **Quality Gates** | `.agents/governance/core/quality/` | Universal quality filter |
-| **Profiles** | `.agents/governance/profiles/` | Language, framework, project-type overlays |
-| **Architecture** | `.agents/governance/architecture/` | Universal + overlay arch rules |
-| **Review** | `.agents/governance/standards/review/` | Code review + recursive review |
-| **Evidence Model** | `.agents/governance/standards/documentation/evidence-model.md` | Human vs machine evidence |
-| **Management Model** | `.agents/governance/delivery/operations/management-model.md` | Operational management |
-| **Security** | `.agents/governance/security/` | OWASP-aligned security baseline |
-| **Config** | `.agents/config/` | Machine-readable project config |
-
----
-
-## Evidence Model
-
-Evidence is split into two layers:
-
-- **`EVIDENCE/`** — human-readable dashboard at project root. Small summaries
-  that link to machine evidence.
-- **`.agents/management/evidence/`** — machine evidence. Verbose, detailed,
-  agent-generated data organized into `phases/`, `reviews/`, `validation/`,
-  `security/`, `performance/`, `releases/`, `truth/`, and `raw/`.
-
-Rule: the human dashboard summarizes and links. Raw data stays in machine
-evidence. Duplication is forbidden.
-
----
-
-## Management Model
-
-```
-.agents/management/
-├── CURRENT.md     # Operational truth now
-├── ACTIVE.md      # Active work board
-├── TODO.md        # Planned work queue
-├── BUGS.md        # Defect/regression queue
-├── DECISIONS.md   # Architecture/process decisions
-├── RISKS.md       # Accepted debt and risk register
-├── STATUS.md      # GREEN/YELLOW/RED snapshot
-└── evidence/      # Machine evidence tree
+```text
+rulebook/
+├── 00-foundation/
+├── 10-what-we-want/
+├── 20-see-the-system/
+├── 30-make-a-plan/
+├── 40-code-by-the-rules/
+├── 50-prove-it-works/
+├── 60-review-the-code/
+├── 70-fix-the-problem/
+├── 80-improve-the-code/
+├── 90-secure-the-code/
+├── 100-prepare-to-ship/
+├── 110-ship-the-code/
+└── 120-save-the-proofs/
 ```
 
----
+Start with [`rulebook/00-foundation/how-to-use-the-rulebook.md`](rulebook/00-foundation/how-to-use-the-rulebook.md).
 
-## Profile System
+## Placement Law
 
-Profiles are **optional overlays** that add language-specific, framework-specific,
-or project-type-specific rules. The parent harness works without them.
+- Every active procedural `how-to-*.md` rule has one canonical home under one `rulebook/<stage>/` directory.
+- A rule may be referenced by several stages but is authored once.
+- Cross-stage policies do not use `how-to-*` names and belong in `shared-rules/`.
+- Language, framework, architecture, purpose, project-type, and work-mode specialization belongs in `profiles/`.
+- Project-specific deviations belong in `projects/<project>/overrides/` or the adopting project's local contract.
+- `.agents/.rules/` is a compatibility projection, not a competing authored source.
 
-### Available Profiles
+## Learning-By-Doing
 
-| Category | Profiles |
-|:---|:---|
-| **Languages** | `php`, `javascript`, `typescript`, `css`, `nodejs`, `go` |
-| **Frameworks** | `laravel`, `express`, `react`, `nextjs`, `v-web-components` |
-| **Project Types** | `framework`, `web-app`, `library`, `cli`, `api-service`, `monorepo`, `infrastructure` |
-| **Overlays** | `strict-security`, `high-performance`, `experimental`, `enterprise-regulated` |
-| **Repository Kinds** | `governance-source` |
+Select [`profiles/purposes/learning.md`](profiles/purposes/learning.md) when the goal is to learn the system while building it. This profile requires simple explanations, real triggers, ordered flows, state changes, Mermaid where useful, failure paths, debugging entry points, and self-checks.
 
-### Profile Selection
+The success test is that the learner can redraw and explain the system independently—not that a document reached a word count.
 
-Projects declare their profiles in `AGENTS.md` under "Applied Governance Stack"
-or in `.agents/config/project.json`. If neither exists, the resolution algorithm
-infers profiles from repository signals (e.g., `go.mod` → Go, `package.json` → Node.js).
+## Known Project Records
 
----
-
-## Recursive Governance Review
-
-Every change must pass the recursive review loop before commit:
-
-```
-implement → validate → run gates → recursive review →
-fix findings → revalidate → re-review → commit
-```
-
-Passing tests alone is not commit permission. Passing static analysis alone is
-not commit permission. The full loop must be clean.
-
----
-
-## How to Adopt ("OS Installation")
-
-```bash
-# Install the harness into a project
-/path/to/agent-harness/install-os.sh /path/to/your/project
-
-# With language and framework profiles
-/path/to/agent-harness/install-os.sh /path/to/your/project \
-  --language=typescript --language=nodejs --framework=react
-
-# With platform adapters
-/path/to/agent-harness/install-os.sh /path/to/your/project --platform=opencode,cline
-
-# The result:
-# - .agents/.rules/         ← mounted reusable rules
-# - .agents/                ← project workspace skeleton
-# - .agents/config/         ← machine-readable project config
-# - .agents/management/     ← management model with evidence tree
-# - EVIDENCE/               ← human-readable dashboard
-# - AGENTS.md               ← project-local contract
-# - merge-files.sh          ← snapshot generator
-# - Platform adapters       ← CLAUDE.md, .cursorrules, etc.
-```
-
-### After Installation
-
-1. Edit `AGENTS.md` to declare your applied governance stack
-2. Edit `.agents/config/project.json` to set language/framework/project-type
-3. Fill in your canonical validation, development, and release entrypoints
-4. Keep `AGENTS.md` short — long procedures belong in governance docs
-
----
-
-## How to Choose Profiles
-
-- **Language profiles**: one per language your project actively uses
-- **Framework profiles**: only if the framework is genuinely in use
-- **Project-type profiles**: match your project's primary delivery shape
-- **Repository-kind profiles**: only for non-standard repos (governance sources, etc.)
-
-Combine profiles freely: `typescript` + `nodejs` + `react` + `web-app` is valid.
-The resolution algorithm composes all active profiles.
-
----
-
-## `projects/` Directory (Legacy Reference)
-
-The [`projects/`](projects/) folder is a temporary knowledge base of
-documentation vacuumed from real-world projects. It serves as raw material for
-generalizing rules into the core `.agents` OS. Once a rule is generalized, the
-project-specific reference becomes legacy data.
-
----
+- `projects/homer/`: source of the canonical lifecycle ordering.
+- `projects/polymoly/`: known source of learning and architecture-documentation rules.
+- `projects/avax/`: rule inventory still pending.
+- `projects/rulebook-system/`: this repository's own adoption contract.
 
 ## Validation
 
 ```bash
-./tests/smoke-routing-hooks.sh
-./tests/smoke-subagent-delegation.sh
+make validate
 ```
 
----
+The validator checks required lifecycle stages, ordering, canonical rule placement, empty rules, registry IDs, registry paths, and migration destinations.
 
-## Completion Criteria for Changes
+## Migration State
 
-1. Does the rule belong in the **Master Contract** or a **Specialized Profile**?
-2. Does it maintain the **Order of Precedence**?
-3. Is the parent harness still generic and language-agnostic?
-4. Are scaffolds consistent with the documented model?
-5. Is the evidence model respected (human dashboard vs machine evidence)?
+The new canonical tree and first rule migration slice are present. Compatibility surfaces, installer/compiler path changes, frozen-profile promotion, full duplicate cleanup, and the physical root-directory rename remain explicit follow-up work.
 
----
-*No offload recommended for this step.*
+See [`migrations/reports/migration-status.md`](migrations/reports/migration-status.md) for the exact proven and unproven scope.

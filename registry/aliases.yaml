@@ -1,0 +1,8 @@
+schemaVersion: 1
+aliases:
+  - legacy: agent-harness
+    canonical: rulebook-system
+  - legacy: .agents/governance
+    canonical: root-authored-rule-sources
+  - legacy: .agents/.rules
+    canonical: installed-compatibility-projection

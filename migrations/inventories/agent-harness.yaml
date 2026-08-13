@@ -1,0 +1,28 @@
+schemaVersion: 1
+sourceProject: agent-harness
+sourceRoot: /home/shomsy/projects/agent-harness
+newIdentity: rulebook-system
+legacySurfaces:
+  - path: .agents/governance
+    role: local-authored-or-overlay-rules
+    disposition: migrate-by-classification
+  - path: .agents/.rules
+    role: frozen-installed-baseline
+    disposition: retain-as-compatibility-projection-until-compiler-cutover
+  - path: governance
+    role: parallel-or-legacy-rule-surface
+    disposition: inventory-and-deduplicate-before-removal
+  - path: .agents/config
+    role: project-and-evidence-schemas
+    disposition: promote-reusable-schemas-to-root-schemas
+  - path: .agents/templates
+    role: reusable-and-project-creation-templates
+    disposition: promote-reusable-templates-to-root-templates
+  - path: .agents/management
+    role: operational-state-and-evidence
+    disposition: retain-as-project-local-operational-state
+knownRisks:
+  - competing authored truth across root governance, .agents/governance, and .agents/.rules
+  - empty files in local governance while frozen baseline contains non-empty rules
+  - stale path references in precedence, installer, compiler, and README surfaces
+  - large draft documents containing conversational wrapper text

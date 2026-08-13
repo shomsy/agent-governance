@@ -1,0 +1,30 @@
+schemaVersion: 1
+profiles:
+  - id: PURPOSE-LEARNING
+    category: purposes
+    path: profiles/purposes/learning.md
+    status: active
+  - id: LANGUAGE-NODEJS
+    category: languages
+    path: profiles/languages/nodejs.md
+    status: active
+  - id: LANGUAGE-PHP-CODE-STYLE
+    category: languages
+    path: profiles/languages/php/code-style.md
+    status: active
+  - id: INTEGRATION-MCP-EXAMPLE
+    category: integrations
+    path: profiles/integrations/mcp-example.md
+    status: example
+  - id: ROLE-ENGINEERING-REVIEWER
+    category: roles
+    path: profiles/roles/engineering-reviewer.md
+    status: active
+  - id: ROLE-LEGAL-EXECUTIVE-REVIEWER
+    category: roles
+    path: profiles/roles/legal-executive-reviewer.md
+    status: active
+  - id: ROLE-UX-UI-REVIEWER
+    category: roles
+    path: profiles/roles/ux-ui-reviewer.md
+    status: active

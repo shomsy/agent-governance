@@ -1,78 +1,90 @@
-# AGENTS.md — Agent Harness Repository Contract
+# AGENTS.md — Rulebook System Repository Contract
 
-Version: 3.0.0
+Version: 4.0.0
 Status: Normative / Local
 Scope: `./**`
 
-This repository maintains the reusable shared **Agent Harness** base for other
-projects. The canonical reusable contract lives in `.agents/AGENTS.md`.
-Deep procedures live in `.agents/governance/**`.
+This repository authors the reusable **Rulebook System**. Its canonical sources live at the repository root in `rulebook/`, `shared-rules/`, `profiles/`, `projects/`, `registry/`, `schemas/`, and `templates/`.
+
+`.agents/` remains a compatibility and project-local operational surface during migration. It is not allowed to become a competing authored source of reusable rules.
 
 ## 0) Order Of Precedence
 
-Agents MUST follow this order in this repository:
+Workers in this repository MUST follow this order:
 
-1. `AGENTS.md`
-2. `.agents/AGENTS.md`
-3. `.agents/governance/core/quality/quality-gates.md`
-4. `.agents/governance/core/bootstrap/agent-bootstrap.md`
-5. `.agents/governance/core/resolution/profile-resolution-algorithm.md`
-6. `.agents/governance/standards/documentation/evidence-model.md`
-7. `.agents/management/TODO.md` | `.agents/management/BUGS.md`
-8. `.agents/skills/**` (Reusable Agent Skills)
-9. `EVIDENCE/**`
-10. `README.md`
-11. `scaffolds/**`
+1. explicit user instruction;
+2. this `AGENTS.md`;
+3. `rulebook/00-foundation/how-to-use-the-rulebook.md`;
+4. the active `rulebook/<stage>/README.md` and its primary `how-to-*` rules;
+5. non-weakenable constraints selected from `shared-rules/**`;
+6. explicitly selected `profiles/**`;
+7. `projects/rulebook-system/project-profile.yaml` and local overrides;
+8. active operational state and evidence under `.agents/management/**`;
+9. supporting `docs/**`, templates, examples, and migration reports.
 
-**Governance directories** (loaded on demand, not by precedence order):
+The precedence chain MUST NOT reference a path that does not exist.
 
-- `.agents/governance/profiles/**` — language, framework, project-type profiles
-- `.agents/governance/architecture/**` — architecture profiles and standards
-- `.agents/governance/security/**` — threat models, abuse cases, security lanes
-- `.agents/governance/delivery/operations/**` — runbooks, operational procedures
-- `.agents/governance/core/flags/` — feature flag definitions
+## 1) Canonical Source Rules
 
-The precedence chain MUST NOT reference files that do not exist on disk.
+1. Every active procedural rule named `how-to-*.md` MUST have one canonical SDLC home in exactly one of these forms:
+   - universal: `rulebook/<numbered-stage>/how-to-*.md`;
+   - profile-specific: `profiles/<category>/<profile>/rulebook/<numbered-stage>/how-to-*.md`;
+   - project-specific: `projects/<project>/overrides/rulebook/<numbered-stage>/how-to-*.md`.
+2. Cross-stage policies MUST live under `shared-rules/` and MUST NOT be named `how-to-*`.
+3. Profiles and projects MUST mirror the canonical SDLC rather than inventing a second process taxonomy.
+4. Project-specific deviations MUST live under the matching project override stage or in the adopting project.
+5. A rule may be referenced many times but authored once.
+6. `.agents/.rules/` is a compatibility projection until compiler cutover; it MUST NOT be edited as the new canonical truth.
+7. Legacy paths MUST be mapped in `migrations/mappings/` before deletion or archival.
 
-## 1) Local Rules
+## 2) Structural Change Contract
 
-1. Keep `.agents/AGENTS.md` generic and reusable across unrelated projects.
-2. Do not hardcode product-specific runtime paths, toolchains, or release tools
-   into the global contract.
-3. If an example is needed, put it in `scaffolds/**` or `README.md`, not in the
-   global contract.
-4. Keep this repository understandable as a portable OS source:
-   - global contract in `.agents/AGENTS.md`
-   - local project overrides in `AGENTS.md`
-   - specialized rules in `.agents/governance/**`
-5. Prefer subtraction over expansion. If a rule can move out of the global and
-   still work, move it out.
+A structural rule change is complete only when all affected surfaces agree:
 
-## 2) Completion Criteria
+- canonical source path;
+- lifecycle ownership;
+- registry entry;
+- schema or template when relevant;
+- migration mapping;
+- compatibility projection or explicit compatibility status;
+- README and adoption guidance;
+- structural validation.
 
-A change here is complete only when:
+Broken links, stale precedence paths, and duplicate authored truth are governance bugs.
 
-1. `.agents/AGENTS.md` remains generic
-2. the local repository contract remains short
-3. README adoption instructions still match the file layout
-4. scaffold files still reflect the documented precedence model
+## 3) Validation
 
-## 3) Offload Output Contract
+The canonical validation entrypoint is:
+
+```bash
+make validate
+```
+
+At minimum it MUST check lifecycle stages and order, canonical `how-to-*` placement, empty rule files, duplicate registry IDs, registry paths, and migration destinations.
+
+No green claim may be made when the validation entrypoint was not executed successfully. A tooling outage must be reported as a blocker, not converted into assumed success.
+
+## 4) Current Migration Constraints
+
+- Repository identity is Rulebook System.
+- The filesystem checkout directory may temporarily remain named `agent-harness`.
+- `governance/`, `.agents/governance/`, and `.agents/.rules/` contain legacy or compatibility material that still requires classified migration.
+- Existing evidence and management state remain operational history and must not be discarded during source reorganization.
+
+## 5) Completion Criteria
+
+A change is complete only when:
+
+1. one canonical source exists for each active rule;
+2. lifecycle placement is defensible;
+3. shared and profile boundaries are not blurred;
+4. project-specific content has not leaked into reusable law;
+5. migration state is honest;
+6. validation and evidence support every completion claim.
+
+## 6) Offload Output Contract
 
 Final user-facing responses must include one short offload note:
 
-- either a short recommendation, or
+- either a concrete recommendation, or
 - `No offload recommended for this step.`
-
-## 4) Local Applied Governance Stack
-
-This repository should dogfood its own reusable governance where that improves
-the Agent Harness as a portable OS source.
-
-- Repository Kind: `governance source`
-- Applied Repository Profile:
-  `.agents/governance/profiles/repository-kinds/governance-source.md`
-- Primary Surfaces: `.agents/**`, `scaffolds/**`, `install-os.sh`,
-  `merge-files.sh`, root documentation, and generated adapters
-- Structural Change Ceremony: update precedence, indexes, installer/scaffold
-  paths, validation commands, and merged snapshot together

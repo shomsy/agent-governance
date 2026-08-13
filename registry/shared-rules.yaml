@@ -1,0 +1,73 @@
+schemaVersion: 1
+sharedRules:
+  - id: SR-GOV-BOOTSTRAP
+    category: governance
+    path: shared-rules/governance/bootstrap.md
+    source: .agents/governance/core/bootstrap/agent-bootstrap.md
+  - id: SR-GOV-QUALITY-GATES
+    category: governance
+    path: shared-rules/governance/quality-gates.md
+    source: .agents/governance/core/quality/quality-gates.md
+  - id: SR-GOV-RESOLUTION
+    category: governance
+    path: shared-rules/governance/rule-resolution.md
+    source: .agents/governance/core/resolution/profile-resolution-algorithm.md
+  - id: SR-GOV-AUTHORING
+    category: governance
+    path: shared-rules/governance/rule-authoring-standard.md
+    source: .agents/governance/standards/governance/governance-authoring-standard.md
+  - id: SR-GOV-PRECEDENCE
+    category: governance
+    path: shared-rules/governance/rule-precedence.md
+  - id: SR-GOV-CHANGE
+    category: governance
+    path: shared-rules/governance/change-policy.md
+  - id: SR-GOV-EXCEPTION
+    category: governance
+    path: shared-rules/governance/exception-policy.md
+  - id: SR-GOV-OWNERSHIP
+    category: governance
+    path: shared-rules/governance/ownership-policy.md
+  - id: SR-ARCH-FRACTAL-FLOW
+    category: architecture
+    path: shared-rules/architecture/fractal-flow-architecture-standard.md
+    source: .agents/governance/architecture/how-to-architecture.md
+  - id: SR-ARCH-PUBLIC-API
+    category: architecture
+    path: shared-rules/architecture/public-api-boundary-standard.md
+    source: .agents/governance/architecture/how-to-architecture-extension.md
+  - id: SR-CODE-CLEAN-CODE-CANON
+    category: coding
+    path: shared-rules/coding/clean-code-canon.md
+    source: .agents/governance/standards/coding/how-to-clean-code.md
+  - id: SR-CODE-STANDARD
+    category: coding
+    path: shared-rules/coding/coding-standard.md
+    source: .agents/governance/standards/coding/how-to-coding-standards.md
+  - id: SR-CODE-NAMING
+    category: coding
+    path: shared-rules/coding/naming-standard.md
+    source: .agents/governance/standards/coding/naming-standard.md
+  - id: SR-REVIEW-RECURSIVE
+    category: review
+    path: shared-rules/review/recursive-review-contract.md
+    source: .agents/governance/standards/review/recursive-review-contract.md
+  - id: SR-EVIDENCE-MODEL
+    category: evidence
+    path: shared-rules/evidence/evidence-model.md
+    source: .agents/governance/standards/documentation/evidence-model.md
+  - id: SR-EXECUTION-POLICY
+    category: execution
+    path: shared-rules/execution/execution-policy.md
+    source: .agents/governance/execution/policy/execution-policy.md
+  - id: SR-DOC-ARCHITECTURE
+    category: documentation
+    path: shared-rules/documentation/architecture-documentation-standard.md
+    source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-document.md
+  - id: SR-DOC-MERMAID
+    category: documentation
+    path: shared-rules/documentation/mermaid-standard.md
+    source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-document.md
+  - id: SR-DOC-LEARNING-BY-DOING
+    category: documentation
+    path: shared-rules/documentation/learning-by-doing-standard.md

@@ -1,0 +1,166 @@
+schemaVersion: 1
+contract:
+  universalProcedurePattern: rulebook/<stage>/how-to-*.md
+  profileProcedurePattern: profiles/<category>/<profile>/rulebook/<stage>/how-to-*.md
+  projectProcedurePattern: projects/<project>/overrides/rulebook/<stage>/how-to-*.md
+  rule: every active how-to procedure has one canonical path inside an SDLC stage; standards and profiles must not use how-to naming
+migrations:
+  - legacyName: how-to-write-project.md
+    classification: universal-procedure
+    stage: 00-foundation
+    canonicalProcedure: rulebook/00-foundation/how-to-write-project-rulebook.md
+    sources:
+      - .agents/templates/how-to-write-project.md
+      - scaffolds/templates/how-to-write-project.md
+  - legacyName: how-to-document.md
+    classification: universal-procedure-with-shared-teaching-standards
+    stage: 20-see-the-system
+    canonicalProcedure: rulebook/20-see-the-system/how-to-document.md
+    supportingRules:
+      - shared-rules/documentation/architecture-documentation-standard.md
+      - shared-rules/documentation/mermaid-standard.md
+      - shared-rules/documentation/learning-by-doing-standard.md
+    duplicateSources:
+      - .agents/.rules/governance/standards/documentation/how-to-document.md
+      - projects/polymoly/.agents/.rules/governance/standards/documentation/how-to-document.md
+      - projects/step-by-step-animator/.agents/.rules/governance/standards/documentation/how-to-document.md
+      - projects/step-by-step-lesson-engine/.agents/.rules/governance/standards/documentation/how-to-document.md
+  - legacyName: how-to-document-flow.md
+    classification: universal-procedure
+    stage: 20-see-the-system
+    canonicalProcedure: rulebook/20-see-the-system/how-to-document-flow.md
+    duplicateSources:
+      - .agents/.rules/governance/standards/documentation/how-to-document-flow.md
+      - projects/polymoly/.agents/.rules/governance/standards/documentation/how-to-document-flow.md
+      - projects/step-by-step-animator/.agents/.rules/governance/standards/documentation/how-to-document-flow.md
+      - projects/step-by-step-lesson-engine/.agents/.rules/governance/standards/documentation/how-to-document-flow.md
+  - legacyName: how-to-architecture.md
+    classification: procedure-plus-shared-standard
+    stage: 30-make-a-plan
+    canonicalProcedure: rulebook/30-make-a-plan/how-to-design-architecture.md
+    canonicalStandard: shared-rules/architecture/fractal-flow-architecture-standard.md
+    sources:
+      - .agents/governance/architecture/how-to-architecture.md
+  - legacyName: how-to-architecture-extension.md
+    classification: procedure-plus-shared-standard
+    stage: 30-make-a-plan
+    canonicalProcedure: rulebook/30-make-a-plan/how-to-design-public-api-boundary.md
+    canonicalStandard: shared-rules/architecture/public-api-boundary-standard.md
+    sources:
+      - .agents/governance/architecture/how-to-architecture-extension.md
+  - legacyName: how-to-clean-code.md
+    classification: procedure-plus-shared-standard
+    stage: 40-code-by-the-rules
+    canonicalProcedure: rulebook/40-code-by-the-rules/how-to-write-clean-code.md
+    canonicalStandard: shared-rules/coding/clean-code-canon.md
+    sources:
+      - .agents/governance/standards/coding/how-to-clean-code.md
+  - legacyName: how-to-code-style.md
+    classification: universal-procedure-plus-language-profile
+    stage: 40-code-by-the-rules
+    canonicalProcedure: rulebook/40-code-by-the-rules/how-to-apply-code-style.md
+    canonicalProfile: profiles/languages/php/code-style.md
+    sources:
+      - .agents/governance/standards/coding/how-to-code-style.md
+  - legacyName: how-to-coding-standards.md
+    classification: procedure-plus-shared-standard
+    stage: 40-code-by-the-rules
+    canonicalProcedure: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+    canonicalStandard: shared-rules/coding/coding-standard.md
+    duplicateSources:
+      - .agents/.rules/governance/standards/coding/how-to-coding-standards.md
+      - projects/polymoly/.agents/.rules/governance/standards/coding/how-to-coding-standards.md
+      - projects/step-by-step-animator/.agents/.rules/governance/standards/coding/how-to-coding-standards.md
+      - projects/step-by-step-lesson-engine/.agents/.rules/governance/standards/coding/how-to-coding-standards.md
+    sources:
+      - .agents/governance/standards/coding/how-to-coding-standards.md
+  - legacyName: how-to-unit-test.md
+    classification: universal-procedure
+    stage: 50-prove-it-works
+    canonicalProcedure: rulebook/50-prove-it-works/how-to-unit-test.md
+    sources:
+      - .agents/governance/standards/testing/how-to-unit-test.md
+  - legacyName: how-to-code-review.md
+    classification: universal-procedure
+    stage: 60-review-the-code
+    canonicalProcedure: rulebook/60-review-the-code/how-to-code-review.md
+    duplicateSources:
+      - .agents/.rules/governance/standards/review/how-to-code-review.md
+      - projects/polymoly/.agents/.rules/governance/standards/review/how-to-code-review.md
+      - projects/step-by-step-animator/.agents/.rules/governance/standards/review/how-to-code-review.md
+      - projects/step-by-step-lesson-engine/.agents/.rules/governance/standards/review/how-to-code-review.md
+    sources:
+      - .agents/governance/standards/review/how-to-code-review.md
+  - legacyName: how-to-strict-review.md
+    classification: universal-procedure
+    stage: 60-review-the-code
+    canonicalProcedure: rulebook/60-review-the-code/how-to-strict-review.md
+    duplicateSources:
+      - .agents/.rules/governance/standards/review/how-to-strict-review.md
+      - projects/polymoly/.agents/.rules/governance/standards/review/how-to-strict-review.md
+      - projects/step-by-step-animator/.agents/.rules/governance/standards/review/how-to-strict-review.md
+      - projects/step-by-step-lesson-engine/.agents/.rules/governance/standards/review/how-to-strict-review.md
+    sources:
+      - .agents/governance/standards/review/how-to-strict-review.md
+archivedPilotSources:
+  - source: .agents/archive/pilots/MILOS-ACADEMY/academy/docs/governance/how-to-code-review.md
+    canonical: rulebook/60-review-the-code/how-to-code-review.md
+  - source: .agents/archive/pilots/MILOS-ACADEMY/academy/docs/governance/how-to-coding-standards.md
+    canonical: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+  - source: .agents/archive/pilots/MILOS-ACADEMY/academy/docs/governance/how-to-document.md
+    canonical: rulebook/20-see-the-system/how-to-document.md
+  - source: .agents/archive/pilots/components/Foundation/AI Prompts/how-to-code-review.md
+    canonical: rulebook/60-review-the-code/how-to-code-review.md
+  - source: .agents/archive/pilots/components/Foundation/AI Prompts/how-to-coding-standards.md
+    canonical: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+  - source: .agents/archive/pilots/components/Foundation/AI Prompts/how-to-document.md
+    canonical: rulebook/20-see-the-system/how-to-document.md
+  - source: .agents/archive/pilots/components/Foundation/Container/how-to-code-review.md
+    canonical: projects/avax/overrides/rulebook/60-review-the-code/how-to-review-avax-container.md
+  - source: .agents/archive/pilots/components/Foundation/Container/how-to-coding-standards.md
+    canonical: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+  - source: .agents/archive/pilots/components/Foundation/Container/how-to-document.md
+    canonical: projects/avax/overrides/rulebook/20-see-the-system/how-to-document-avax-container.md
+  - source: .agents/archive/pilots/components/Foundation/HTTP/Router/how-to-ARCHITECTURE EXECUTION POLICY.md
+    canonical: projects/avax/overrides/rulebook/40-code-by-the-rules/how-to-enforce-router-architecture.md
+  - source: .agents/archive/pilots/components/Foundation/HTTP/Router/how-to-code-review.md
+    canonical: rulebook/60-review-the-code/how-to-code-review.md
+  - source: .agents/archive/pilots/components/Foundation/HTTP/Router/how-to-coding-standards.md
+    canonical: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+  - source: .agents/archive/pilots/components/Foundation/HTTP/Router/how-to-document.md
+    canonical: rulebook/20-see-the-system/how-to-document.md
+  - source: .agents/archive/pilots/polymoly/system/docs/development/governance/how-to-code-review.md
+    canonical: rulebook/60-review-the-code/how-to-code-review.md
+  - source: .agents/archive/pilots/polymoly/system/docs/development/governance/how-to-coding-standards.md
+    canonical: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+  - source: .agents/archive/pilots/polymoly/system/docs/development/governance/how-to-document-flow.md
+    canonical: rulebook/20-see-the-system/how-to-document-flow.md
+  - source: .agents/archive/pilots/polymoly/system/docs/development/governance/how-to-document.md
+    canonical: rulebook/20-see-the-system/how-to-document.md
+  - source: .agents/archive/pilots/polymoly/system/docs/development/governance/how-to-strict-review.md
+    canonical: rulebook/60-review-the-code/how-to-strict-review.md
+  - source: .agents/archive/pilots/polymoly/system/docs/development/governance/shared/agent-governance/how-to-code-review.md
+    canonical: rulebook/60-review-the-code/how-to-code-review.md
+  - source: .agents/archive/pilots/polymoly/system/docs/development/governance/shared/agent-governance/how-to-coding-standards.md
+    canonical: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+  - source: .agents/archive/pilots/polymoly/system/docs/development/governance/shared/agent-governance/how-to-document.md
+    canonical: rulebook/20-see-the-system/how-to-document.md
+activeScopedProcedures:
+  profiles:
+    - path: profiles/languages/go/rulebook/40-code-by-the-rules/how-to-use-screaming-go-structure.md
+      stage: 40-code-by-the-rules
+    - path: profiles/languages/php/rulebook/40-code-by-the-rules/how-to-write-php-application-container-code.md
+      stage: 40-code-by-the-rules
+  projects:
+    - path: projects/polymoly/overrides/rulebook/50-prove-it-works/how-to-test-polymoly.md
+      stage: 50-prove-it-works
+    - path: projects/polymoly/overrides/rulebook/60-review-the-code/how-to-review-polymoly.md
+      stage: 60-review-the-code
+    - path: projects/avax/overrides/rulebook/00-foundation/how-to-write-avax.md
+      stage: 00-foundation
+    - path: projects/avax/overrides/rulebook/20-see-the-system/how-to-document-avax-container.md
+      stage: 20-see-the-system
+    - path: projects/avax/overrides/rulebook/40-code-by-the-rules/how-to-enforce-router-architecture.md
+      stage: 40-code-by-the-rules
+    - path: projects/avax/overrides/rulebook/60-review-the-code/how-to-review-avax-container.md
+      stage: 60-review-the-code

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rulebook-system.local/schemas/rule.schema.json",
+  "title": "Rulebook Rule",
+  "type": "object",
+  "required": ["id", "kind", "status", "path"],
+  "properties": {
+    "id": {"type": "string", "minLength": 3},
+    "kind": {"enum": ["how-to", "shared-rule"]},
+    "stage": {"type": "string"},
+    "category": {"type": "string"},
+    "status": {"enum": ["active", "migrated", "needs-editorial-cleanup", "deprecated", "archived"]},
+    "path": {"type": "string", "minLength": 1},
+    "source": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"kind": {"const": "how-to"}}},
+      "then": {"required": ["stage"]}
+    },
+    {
+      "if": {"properties": {"kind": {"const": "shared-rule"}}},
+      "then": {"required": ["category"]}
+    }
+  ],
+  "additionalProperties": false
+}

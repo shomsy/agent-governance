@@ -1,0 +1,11 @@
+schemaVersion: 1
+inventories:
+  - migrations/inventories/agent-harness.yaml
+  - migrations/inventories/homer.yaml
+  - migrations/inventories/polymoly.yaml
+  - migrations/inventories/avax.yaml
+mappings:
+  - migrations/mappings/old-to-new-rules.yaml
+  - migrations/mappings/how-to-rules.yaml
+reports:
+  - migrations/reports/migration-status.md

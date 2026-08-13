@@ -1,0 +1,148 @@
+schemaVersion: 1
+placementContract:
+  universal: rulebook/<stage>/how-to-*.md
+  profileSpecific: profiles/<category>/<profile>/rulebook/<stage>/how-to-*.md
+  projectSpecific: projects/<project>/overrides/rulebook/<stage>/how-to-*.md
+  template: templates/<purpose>-template.md
+
+rules:
+  # Existing canonical Rulebook System rules
+  - source: rulebook/00-foundation/how-to-use-the-rulebook.md
+    target: rulebook/00-foundation/how-to-use-the-rulebook.md
+    disposition: canonical
+  - source: rulebook/00-foundation/how-to-write-project-rulebook.md
+    target: rulebook/00-foundation/how-to-write-project-rulebook.md
+    disposition: canonical
+  - source: rulebook/30-make-a-plan/how-to-design-architecture.md
+    target: rulebook/20-see-the-system/how-to-architecture.md
+    disposition: canonical-needs-editorial-cleanup
+  - source: rulebook/20-see-the-system/how-to-document-flow.md
+    target: rulebook/20-see-the-system/how-to-document-flow.md
+    disposition: canonical
+  - source: rulebook/20-see-the-system/how-to-document.md
+    target: rulebook/20-see-the-system/how-to-document.md
+    disposition: canonical
+  - source: rulebook/30-make-a-plan/how-to-design-public-api-boundary.md
+    target: rulebook/30-make-a-plan/how-to-architecture-extension.md
+    disposition: canonical
+  - source: rulebook/40-code-by-the-rules/how-to-write-clean-code.md
+    target: rulebook/40-code-by-the-rules/how-to-clean-code.md
+    disposition: canonical
+  - source: rulebook/40-code-by-the-rules/how-to-apply-code-style.md
+    target: rulebook/40-code-by-the-rules/how-to-code-style.md
+    disposition: canonical
+  - source: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+    target: rulebook/40-code-by-the-rules/how-to-coding-standards.md
+    disposition: canonical
+  - source: rulebook/50-prove-it-works/how-to-unit-test.md
+    target: rulebook/50-prove-it-works/how-to-unit-test.md
+    disposition: canonical
+  - source: rulebook/60-review-the-code/how-to-code-review.md
+    target: rulebook/60-review-the-code/how-to-code-review.md
+    disposition: canonical
+  - source: rulebook/60-review-the-code/how-to-strict-review.md
+    target: rulebook/60-review-the-code/how-to-strict-review.md
+    disposition: canonical
+
+  # Frozen .agents compatibility copies: all merge into existing canonical rules
+  - source: .agents/.rules/governance/standards/coding/how-to-coding-standards.md
+    target: rulebook/40-code-by-the-rules/how-to-coding-standards.md
+    disposition: merge-then-delete-legacy-copy
+  - source: .agents/.rules/governance/standards/documentation/how-to-document-flow.md
+    target: rulebook/20-see-the-system/how-to-document-flow.md
+    disposition: merge-then-delete-legacy-copy
+  - source: .agents/.rules/governance/standards/documentation/how-to-document.md
+    target: rulebook/20-see-the-system/how-to-document.md
+    disposition: merge-then-delete-legacy-copy
+  - source: .agents/.rules/governance/standards/review/how-to-code-review.md
+    target: rulebook/60-review-the-code/how-to-code-review.md
+    disposition: merge-then-delete-legacy-copy
+  - source: .agents/.rules/governance/standards/review/how-to-strict-review.md
+    target: rulebook/60-review-the-code/how-to-strict-review.md
+    disposition: merge-then-delete-legacy-copy
+
+  # PolyMoly reusable rules
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-advanced-patterns.md
+    target: rulebook/30-make-a-plan/how-to-choose-design-patterns.md
+    disposition: extract-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-capability-completion.md
+    target: rulebook/50-prove-it-works/how-to-complete-a-capability.md
+    disposition: extract-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-code-review.md
+    target: rulebook/60-review-the-code/how-to-code-review.md
+    disposition: merge-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-coding-standards.md
+    target: rulebook/40-code-by-the-rules/how-to-coding-standards.md
+    disposition: merge-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-command-flow-documentation.md
+    target: rulebook/20-see-the-system/how-to-document-command-flow.md
+    disposition: extract-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-command-safety.md
+    target: rulebook/40-code-by-the-rules/how-to-build-safe-mutating-commands.md
+    disposition: extract-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-document-flow.md
+    target: rulebook/20-see-the-system/how-to-document-flow.md
+    disposition: merge-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-document.md
+    target: rulebook/20-see-the-system/how-to-document.md
+    disposition: merge-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-dogfood-polymoly.md
+    target: rulebook/50-prove-it-works/how-to-dogfood-a-product.md
+    disposition: extract-universal-core-and-keep-project-overlay
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-performance.md
+    target: rulebook/80-improve-the-code/how-to-improve-performance.md
+    disposition: extract-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-product-language.md
+    target: rulebook/10-what-we-want/how-to-define-product-language.md
+    disposition: extract-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-product-platform-governance.md
+    target: rulebook/00-foundation/how-to-govern-a-product-platform.md
+    disposition: extract-universal-core-and-keep-project-overlay
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-security-boundaries.md
+    target: rulebook/90-secure-the-code/how-to-secure-system-boundaries.md
+    disposition: extract-universal-core
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-strict-review.md
+    target: rulebook/60-review-the-code/how-to-strict-review.md
+    disposition: merge-universal-core
+
+  # PolyMoly project-specific and Go-profile procedures
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-review-polymoly.md
+    target: projects/polymoly/overrides/rulebook/60-review-the-code/how-to-review-polymoly.md
+    disposition: copy-project-specific
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-screaming-go-structure.md
+    target: profiles/languages/go/rulebook/40-code-by-the-rules/how-to-use-screaming-go-structure.md
+    disposition: extract-go-profile
+  - source: /home/shomsy/projects/polymoly/system/docs/development/governance/how-to-testing-polymoly.md
+    target: projects/polymoly/overrides/rulebook/50-prove-it-works/how-to-test-polymoly.md
+    disposition: copy-project-specific
+
+  # AvaX reusable and project-specific rules
+  - source: /home/shomsy/projects/avax/docs/governance/how-to-architecture.md
+    target: rulebook/20-see-the-system/how-to-architecture.md
+    disposition: merge-universal-core
+  - source: /home/shomsy/projects/avax/docs/governance/how-to-architecture-extension.md
+    target: rulebook/30-make-a-plan/how-to-architecture-extension.md
+    disposition: merge-universal-core
+  - source: /home/shomsy/projects/avax/components/Application/Container/how-to-code-review.md
+    target: projects/avax/overrides/rulebook/60-review-the-code/how-to-review-avax-container.md
+    disposition: copy-project-specific
+  - source: /home/shomsy/projects/avax/components/Application/Container/how-to-coding-standards.md
+    target: profiles/languages/php/rulebook/40-code-by-the-rules/how-to-write-php-application-container-code.md
+    disposition: extract-php-profile-and-keep-project-overlay-if-needed
+  - source: /home/shomsy/projects/avax/components/Application/Container/how-to-document.md
+    target: projects/avax/overrides/rulebook/20-see-the-system/how-to-document-avax-container.md
+    disposition: copy-project-specific
+  - source: /home/shomsy/projects/avax/docs/Router/how-to-ARCHITECTURE EXECUTION POLICY.md
+    target: projects/avax/overrides/rulebook/40-code-by-the-rules/how-to-enforce-router-architecture.md
+    disposition: copy-project-specific-and-normalize-name
+  - source: /home/shomsy/projects/avax/how-to-write-avax.md
+    target: projects/avax/overrides/rulebook/00-foundation/how-to-write-avax.md
+    disposition: copy-project-specific
+
+  # Templates are not active rules and must lose the how-to filename pattern
+  - source: scaffolds/templates/how-to-write-project.md
+    target: templates/project-rulebook-template.md
+    disposition: move-and-rename-template
+  - source: templates/how-to-rule-template.md
+    target: templates/how-to-rule-template.md
+    disposition: canonical-template-exempt

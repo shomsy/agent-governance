@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rulebook-system.local/schemas/lifecycle-stage.schema.json",
+  "title": "Rulebook Lifecycle Stage",
+  "type": "object",
+  "required": ["order", "code", "id", "path"],
+  "properties": {
+    "order": {"type": "integer", "minimum": 0, "multipleOf": 10},
+    "code": {"type": "string", "pattern": "^[0-9]{2,3}$"},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "path": {"type": "string", "pattern": "^rulebook/[0-9]{2,3}-[a-z0-9-]+$"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,14 @@
+schemaVersion: 1
+projects:
+  - id: rulebook-system
+    path: projects/rulebook-system/project-profile.yaml
+    status: active
+  - id: homer
+    path: projects/homer/project-profile.yaml
+    status: connected-lifecycle-source
+  - id: polymoly
+    path: projects/polymoly/project-profile.yaml
+    status: documentation-rules-discovered
+  - id: avax
+    path: projects/avax/project-profile.yaml
+    status: inventory-pending

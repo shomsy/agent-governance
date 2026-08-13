@@ -1,0 +1,64 @@
+schemaVersion: 1
+mappings:
+  - from: .agents/governance/architecture/how-to-architecture.md
+    to: rulebook/30-make-a-plan/how-to-design-architecture.md
+    supportingTarget: shared-rules/architecture/fractal-flow-architecture-standard.md
+    kind: split-procedure-and-standard
+  - from: .agents/governance/architecture/how-to-architecture-extension.md
+    to: rulebook/30-make-a-plan/how-to-design-public-api-boundary.md
+    supportingTarget: shared-rules/architecture/public-api-boundary-standard.md
+    kind: split-procedure-and-standard
+  - from: .agents/governance/standards/coding/how-to-clean-code.md
+    to: rulebook/40-code-by-the-rules/how-to-write-clean-code.md
+    supportingTarget: shared-rules/coding/clean-code-canon.md
+    kind: split-procedure-and-standard
+  - from: .agents/governance/standards/coding/how-to-code-style.md
+    to: rulebook/40-code-by-the-rules/how-to-apply-code-style.md
+    supportingTarget: profiles/languages/php/code-style.md
+    kind: split-procedure-and-profile
+  - from: .agents/governance/standards/coding/how-to-coding-standards.md
+    to: rulebook/40-code-by-the-rules/how-to-follow-coding-standards.md
+    supportingTarget: shared-rules/coding/coding-standard.md
+    kind: split-procedure-and-standard
+  - from: .agents/governance/standards/testing/how-to-unit-test.md
+    to: rulebook/50-prove-it-works/how-to-unit-test.md
+    kind: move-and-clean
+  - from: .agents/governance/standards/review/how-to-code-review.md
+    to: rulebook/60-review-the-code/how-to-code-review.md
+    kind: move-and-clean
+  - from: .agents/governance/standards/review/how-to-strict-review.md
+    to: rulebook/60-review-the-code/how-to-strict-review.md
+    kind: move-and-clean
+  - from: .agents/templates/how-to-write-project.md
+    to: rulebook/00-foundation/how-to-write-project-rulebook.md
+    kind: promote-template-into-procedure
+  - from: .agents/.rules/governance/standards/documentation/how-to-document.md
+    to: rulebook/20-see-the-system/how-to-document.md
+    kind: promote-from-frozen-baseline
+  - from: .agents/.rules/governance/standards/documentation/how-to-document-flow.md
+    to: rulebook/20-see-the-system/how-to-document-flow.md
+    kind: promote-from-frozen-baseline
+  - from: .agents/governance/core/bootstrap/agent-bootstrap.md
+    to: shared-rules/governance/bootstrap.md
+    kind: move-and-reclassify
+  - from: .agents/governance/core/quality/quality-gates.md
+    to: shared-rules/governance/quality-gates.md
+    kind: move-and-reclassify
+  - from: .agents/governance/core/resolution/profile-resolution-algorithm.md
+    to: shared-rules/governance/rule-resolution.md
+    kind: move-and-rename
+  - from: .agents/governance/standards/governance/governance-authoring-standard.md
+    to: shared-rules/governance/rule-authoring-standard.md
+    kind: move-and-rename
+  - from: .agents/governance/standards/coding/naming-standard.md
+    to: shared-rules/coding/naming-standard.md
+    kind: move-and-reclassify
+  - from: .agents/governance/standards/review/recursive-review-contract.md
+    to: shared-rules/review/recursive-review-contract.md
+    kind: move-and-reclassify
+  - from: .agents/governance/standards/documentation/evidence-model.md
+    to: shared-rules/evidence/evidence-model.md
+    kind: move-and-reclassify
+  - from: .agents/governance/execution/policy/execution-policy.md
+    to: shared-rules/execution/execution-policy.md
+    kind: move-and-reclassify

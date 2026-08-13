@@ -1,0 +1,54 @@
+schemaVersion: 1
+stages:
+  - order: 0
+    code: "00"
+    id: foundation
+    path: rulebook/00-foundation
+  - order: 10
+    code: "10"
+    id: what-we-want
+    path: rulebook/10-what-we-want
+  - order: 20
+    code: "20"
+    id: see-the-system
+    path: rulebook/20-see-the-system
+  - order: 30
+    code: "30"
+    id: make-a-plan
+    path: rulebook/30-make-a-plan
+  - order: 40
+    code: "40"
+    id: code-by-the-rules
+    path: rulebook/40-code-by-the-rules
+  - order: 50
+    code: "50"
+    id: prove-it-works
+    path: rulebook/50-prove-it-works
+  - order: 60
+    code: "60"
+    id: review-the-code
+    path: rulebook/60-review-the-code
+  - order: 70
+    code: "70"
+    id: fix-the-problem
+    path: rulebook/70-fix-the-problem
+  - order: 80
+    code: "80"
+    id: improve-the-code
+    path: rulebook/80-improve-the-code
+  - order: 90
+    code: "90"
+    id: secure-the-code
+    path: rulebook/90-secure-the-code
+  - order: 100
+    code: "100"
+    id: prepare-to-ship
+    path: rulebook/100-prepare-to-ship
+  - order: 110
+    code: "110"
+    id: ship-the-code
+    path: rulebook/110-ship-the-code
+  - order: 120
+    code: "120"
+    id: save-the-proofs
+    path: rulebook/120-save-the-proofs

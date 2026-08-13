@@ -1,0 +1,11 @@
+schemaVersion: 1
+sourceProject: avax
+status: inventory-pending
+expectedRuleFamilies:
+  - architecture
+  - clean-code
+  - coding-style
+  - unit-testing
+  - code-review
+  - evidence
+promotionRule: no AvaX rule is promoted until its current source path, content, project assumptions, and duplicate relationship are inspected

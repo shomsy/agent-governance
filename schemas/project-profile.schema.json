@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rulebook-system.local/schemas/project-profile.schema.json",
+  "title": "Rulebook Project Profile",
+  "type": "object",
+  "required": ["schemaVersion", "projectId", "status"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "projectId": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "repositoryPath": {"type": "string"},
+    "repositoryPathStatus": {"type": "string"},
+    "repositoryKind": {"type": "string"},
+    "status": {"type": "string", "minLength": 1},
+    "purposes": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "languages": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "frameworks": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "architectures": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "projectTypes": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "workModes": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "overlays": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "lifecycle": {"type": "string"},
+    "lifecycleSource": {"type": "string"},
+    "canonicalRuleSource": {"type": "string"},
+    "sharedRuleSource": {"type": "string"},
+    "profileSource": {"type": "string"},
+    "localRuleSource": {"type": "string"},
+    "localOverrides": {"type": "string"},
+    "knownRuleSources": {"type": "array", "items": {"type": "string"}},
+    "migrationIntent": {"type": "string"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,19 @@
+schemaVersion: 1
+sourceProject: homer
+sourceRoot: /home/shomsy/projects/homer
+inspectedSources:
+  - .homer/rules/00-reading-order.md
+  - .operator/how-to/homer-lifecycle.md
+promotedReusableConcepts:
+  - lifecycle ordering in increments of ten
+  - lifecycle as public operator language
+  - matching lifecycle procedure loaded before shared project rules
+  - frozen resolved rules during execution
+canonicalTarget:
+  - registry/lifecycle.yaml
+  - rulebook/README.md
+  - rulebook/00-foundation/how-to-use-the-rulebook.md
+retainedAsHomerSpecific:
+  - Homer CLI and MCP public tool bindings
+  - Homer runtime and project evidence paths
+  - project-specific architecture and execution rules
